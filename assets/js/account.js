@@ -109,8 +109,6 @@ function fillProfile(user, p) {
   orgSel.value = (p && p.orgType) || '';
   $('#p-orgname').value = (p && p.orgName) || '';
   $('#p-state').value = (p && p.state) || '';
-  const courses = (p && p.courses) || [];
-  document.querySelectorAll('input[name=course]').forEach((c) => { c.checked = courses.includes(c.value); });
   const subjects = (p && p.subjects) || [];
   document.querySelectorAll('input[name=subject]').forEach((c) => { c.checked = subjects.includes(c.value); });
   $('#p-wish').value = (p && p.wish) || '';
@@ -140,7 +138,6 @@ $('#f-profile').addEventListener('submit', async (e) => {
     orgType: orgSel.value,
     orgName: $('#p-orgname').value.trim(),
     state: $('#p-state').value,
-    courses: [...document.querySelectorAll('input[name=course]:checked')].map((c) => c.value),
     subjects: [...document.querySelectorAll('input[name=subject]:checked')].map((c) => c.value),
     wish: $('#p-wish').value.trim(),
     updates: $('#p-updates').checked,
@@ -169,7 +166,7 @@ function renderHome() {
     ['Name', p.name], ['Email', p.email], ['Phone', p.phone || 'Not given'],
     ['Role', p.role === 'Other' && p.roleOther ? p.roleOther : p.role],
     ['School type', p.orgType], [p.orgType === 'Homeschool' ? 'Homeschool or co-op' : 'School or district', p.orgName || 'Not given'],
-    ['State', p.state], ['Course interest', (p.courses || []).join(', ') || 'None picked'], ['Subjects', (p.subjects || []).join(', ') || 'None picked'],
+    ['State', p.state], ['Subjects', (p.subjects || []).join(', ') || 'None picked'],
     ['Marketing emails', p.updates === false ? 'Off' : 'On']
   ];
   $('#h-profile').innerHTML = rows.map(([k, v]) => `<dt>${k}</dt><dd>${String(v || '').replace(/</g, '&lt;')}</dd>`).join('');
