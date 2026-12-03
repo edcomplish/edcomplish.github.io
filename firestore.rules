@@ -1,0 +1,37 @@
+rules_version = '2';
+// Firestore security rules for the edcomplish-site Firebase project.
+// Paste into Firebase console > Firestore > Rules after any change here.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+    function isAdmin() {
+      return signedIn() && request.auth.token.email_verified == true &&
+        request.auth.token.email.lower() in ['info@edcomplish.com', 'trevernordlund@gmail.com'];
+    }
+    function optStr(d, k, n) {
+      return !(k in d) || (d[k] is string && d[k].size() <= n);
+    }
+    function validProfile(d) {
+      return d.keys().hasOnly(['name', 'email', 'phone', 'role', 'roleOther', 'orgType', 'orgName',
+                               'state', 'courses', 'updates', 'createdAt', 'updatedAt',
+                               'downloads', 'lastDownloadAt'])
+        && d.name is string && d.name.size() > 0 && d.name.size() <= 120
+        && d.email is string && d.email.size() <= 200
+        && d.role is string && d.role.size() > 0 && d.role.size() <= 80
+        && d.orgType is string && d.orgType.size() > 0 && d.orgType.size() <= 80
+        && d.state is string && d.state.size() > 0 && d.state.size() <= 40
+        && optStr(d, 'phone', 40) && optStr(d, 'orgName', 200) && optStr(d, 'roleOther', 120)
+        && (!('courses' in d) || (d.courses is list && d.courses.size() <= 5))
+        && (!('downloads' in d) || (d.downloads is list && d.downloads.size() <= 10))
+        && (!('updates' in d) || d.updates is bool);
+    }
+    // One profile per signed-in account. Only the owner and Edcomplish admins can read it.
+    match /users/{uid} {
+      allow read: if (signedIn() && request.auth.uid == uid) || isAdmin();
+      allow create, update: if signedIn() && request.auth.uid == uid && validProfile(request.resource.data);
+      allow delete: if signedIn() && request.auth.uid == uid;
+    }
+  }
+}
