@@ -3,363 +3,155 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Prompt to Paycheck: AI at Work | A high school applied AI course by Edcomplish</title>
-<meta name="description" content="Prompt to Paycheck: AI at Work is a ready-to-teach, 90-day high school course where students use AI for real work in business and careers, and learn to check it. Tool-neutral, no student accounts required. By Edcomplish.">
-<meta property="og:title" content="Prompt to Paycheck: AI at Work, an Edcomplish course">
+<title>Prompt to Paycheck: AI at Work | High school applied AI course | Edcomplish</title>
+<meta name="description" content="Prompt to Paycheck: AI at Work is a ready-to-teach, 90-day high school course where students use AI for real work in business and careers, and learn to check it.">
+<meta property="og:title" content="Prompt to Paycheck: AI at Work | High school applied AI course | Edcomplish">
+<meta property="og:description" content="Prompt to Paycheck: AI at Work is a ready-to-teach, 90-day high school course where students use AI for real work in business and careers, and learn to check it.">
 <meta property="og:site_name" content="Edcomplish">
-<meta property="og:description" content="A full-semester high school course in applied AI for business and careers, ready to teach on day one.">
 <meta name="robots" content="index, follow">
 <link rel="icon" type="image/svg+xml" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 194 194"><mask id="mi" maskUnits="userSpaceOnUse"><rect x="-26" y="-26" width="332" height="332" fill="%23fff"/><circle cx="137" cy="137" r="33" fill="%23000"/></mask><g mask="url(%23mi)"><rect x="24" y="24" width="132" height="132" rx="30" fill="%231F3864"/><path fill="%23FFFFFF" d="M88.5 116.2Q78.5 116.2 71.1 112.4Q63.6 108.6 59.5 102Q55.4 95.4 55.4 87Q55.4 78.6 59.4 72Q63.4 65.4 70.5 61.7Q77.6 58 86.4 58Q94.7 58 101.6 61.4Q108.5 64.7 112.5 71.3Q116.6 77.8 116.6 87.2Q116.6 88.2 116.5 89.6Q116.4 90.9 116.3 92.1H71.6V81.7H105.8L98.3 84.6Q98.4 80.8 96.9 77.9Q95.4 75.1 92.7 73.6Q90.1 72 86.5 72Q83 72 80.3 73.6Q77.7 75.1 76.2 78Q74.8 80.9 74.8 84.7V87.7Q74.8 91.9 76.5 94.9Q78.2 97.9 81.4 99.5Q84.6 101.1 89.1 101.1Q93.3 101.1 96.2 99.9Q99.2 98.7 102.1 96.3L112.5 107.1Q108.5 111.5 102.5 113.9Q96.6 116.2 88.5 116.2Z"/></g><circle cx="137" cy="137" r="28" fill="%23F28C28"/><path d="M3 9.5 L9.5 15.5 L21.5 2.5" transform="translate(122 126) scale(1.2)" fill="none" stroke="%23FFFFFF" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/></svg>'>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=DM+Sans:wght@400;700&family=Montserrat:wght@800&display=swap" rel="stylesheet">
-<style>
-/* Layout idea: a plum opening band with the 90-day semester as a highlighter-yellow track, then clean white sections, each answering one buyer question. */
-:root{
-  --plum:#241B35; --hl:#FFD43B; --sticky:#FFE680; --sticky-lt:#FFF4C2; --blue:#2F5BFF; --muted:#5E5470; --lav:#CFC6E0; --line:#DDD7E6; --bandlt:#F7F5FB;
-  --display:"Sora","Segoe UI",Arial,sans-serif; --body:"DM Sans","Segoe UI",Arial,sans-serif;
-  color-scheme:light;
-}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-@media (prefers-reduced-motion: reduce){html{scroll-behavior:auto}}
-body{margin:0;background:#fff;color:var(--plum);font-family:var(--body);font-size:17px;line-height:1.6}
-h1,h2,h3{font-family:var(--display);font-weight:800;text-wrap:balance;margin:0}
-h2{font-size:clamp(26px,3.4vw,34px);line-height:1.2;letter-spacing:-0.01em}
-h3{font-size:18px;line-height:1.3}
-a{color:var(--blue)}
-a:focus-visible,button:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
-mark{background:var(--hl);color:var(--plum);padding:0 .14em;border-radius:2px;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
-.kicker{font-family:var(--display);font-weight:800;font-size:12.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
-.lead{max-width:64ch;color:var(--muted);margin:0}
-section{padding:72px 0;border-top:1px solid var(--line)}
-section.tint{background:var(--bandlt)}
-.sec-head{display:grid;gap:12px;margin-bottom:36px}
-.sec-head::after{content:"";width:64px;height:7px;background:var(--hl);border-radius:2px}
-
-.band{background:var(--plum);color:#fff}
-.top{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 0;flex-wrap:wrap}
-.edc-brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
-.logo-mark{width:38px;height:38px;display:block;flex:none}
-.logo-word{font-family:"Montserrat","Segoe UI",Arial,sans-serif;font-weight:800;font-size:24px;letter-spacing:-.02em;line-height:1;color:#fff}
-.logo-word .ed{color:#F28C28}
-.edc-sep{width:1px;height:26px;background:rgba(255,255,255,.3);margin:0 4px}
-.mark{font-family:var(--display);font-weight:800;letter-spacing:.12em;font-size:12.5px;background:var(--hl);color:var(--plum);padding:4px 8px;border-radius:4px}
-@media (max-width:640px){.edc-sep,.edc-brand .mark{display:none}}
-nav{display:flex;gap:20px;flex-wrap:wrap;font-size:15px}
-nav a{text-decoration:none;color:var(--lav)}
-nav a:hover{color:#fff}
-.btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--body);font-weight:700;font-size:15.5px;padding:12px 20px;border-radius:6px;text-decoration:none;border:2px solid transparent}
-.btn-primary{background:var(--hl);color:var(--plum)}
-.btn-primary:hover{background:#FFE066}
-.btn-blue{background:var(--blue);color:#fff}
-.btn-blue:hover{background:#1E47E6}
-.btn-ghost{border-color:rgba(255,255,255,.5);color:#fff}
-.btn-ghost:hover{border-color:#fff}
-.hero{padding:44px 0 80px;display:grid;gap:24px}
-.hero h1{font-size:clamp(32px,5.2vw,56px);line-height:1.1;letter-spacing:-0.02em;max-width:19ch}
-.hero p{max-width:60ch;color:var(--lav);font-size:19px;margin:0}
-.hero .kicker{color:var(--hl)}
-.byline{font-family:var(--display);font-weight:600;font-size:14.5px;letter-spacing:.05em;color:#fff !important;opacity:.85;margin-top:-12px !important}
-.cta{display:flex;gap:12px;flex-wrap:wrap}
-
-.track-box{margin-top:8px;overflow-x:auto;padding-bottom:6px}
-.track{position:relative;min-width:900px;height:168px}
-.rail{position:absolute;left:0;right:0;top:72px;height:8px;border-radius:2px;background:rgba(255,255,255,.16)}
-.fill{position:absolute;left:0;top:72px;height:8px;width:100%;border-radius:2px;background:var(--hl);transform-origin:left center}
-@media (prefers-reduced-motion: no-preference){.fill{animation:grow 1.6s cubic-bezier(.2,.7,.2,1) both}}
-@keyframes grow{from{transform:scaleX(.08)}to{transform:scaleX(1)}}
-.stop{position:absolute;top:0;width:118px;margin-left:-59px;text-align:center;font-size:12.5px;line-height:1.3;color:var(--lav)}
-.stop b{display:block;font-family:var(--display);color:#fff;font-size:13.5px}
-.stop .dot{position:absolute;left:50%;top:65px;width:22px;height:22px;margin-left:-11px;border-radius:5px;background:var(--plum);border:3px solid var(--hl)}
-.stop.exam .dot{border-color:#fff}
-.stop.big .dot{background:var(--hl)}
-.stop.down{top:96px}
-.stop.down .dot{top:-31px}
-.ends{position:absolute;top:96px;font-size:12.5px;color:var(--lav)}
-.ends.l{left:0}.ends.r{right:0;text-align:right}
-
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:-34px;position:relative}
-.stat{background:#fff;border:1px solid var(--line);border-radius:8px;padding:18px 18px 16px;box-shadow:0 8px 24px rgba(36,27,53,.08)}
-.stat .n{font-family:var(--display);font-weight:800;font-size:38px;line-height:1;font-variant-numeric:tabular-nums}
-.stat .n span{background:var(--hl);padding:0 .1em;border-radius:2px}
-.stat .l{margin-top:10px;font-size:14.5px;color:var(--muted);line-height:1.4}
-@media (max-width:820px){.stats{grid-template-columns:repeat(2,1fr)}}
-
-.grid2{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:start}
-@media (max-width:860px){.grid2{grid-template-columns:1fr}}
-.list{list-style:none;margin:0;padding:0;display:grid;gap:14px}
-.list li{display:grid;grid-template-columns:28px 1fr;gap:12px;align-items:start}
-.tag{display:inline-grid;place-items:center;width:28px;height:28px;border:2px solid var(--blue);border-radius:6px;font-family:var(--display);font-weight:800;font-size:14px;color:var(--blue);margin-top:1px}
-.list strong{font-family:var(--display);font-size:15.5px}
-.sticky{background:var(--sticky);border-radius:4px;padding:26px 26px 22px;transform:rotate(-1.2deg);display:grid;gap:10px}
-@media (prefers-reduced-motion: reduce){.sticky{transform:none}}
-.sticky .kicker{color:var(--plum)}
-.sticky ol{margin:0;padding-left:20px;display:grid;gap:8px}
-.sticky p{margin:0;font-size:15.5px}
-
-.tbl-box{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
-table{border-collapse:collapse;width:100%;min-width:640px;font-size:15.5px}
-th{background:var(--plum);color:#fff;font-family:var(--display);font-weight:800;text-align:left;padding:12px 14px;font-size:13.5px}
-td{padding:11px 14px;border-top:1px solid var(--line);vertical-align:top}
-tbody tr:nth-child(even) td{background:var(--bandlt)}
-td.num{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:700}
-tr.hi td{background:var(--sticky-lt) !important;font-weight:700}
-.code{font-family:var(--display);font-weight:800;color:var(--blue)}
-
-.cards3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
-@media (max-width:860px){.cards3{grid-template-columns:1fr}}
-.card{background:#fff;border:1px solid var(--line);border-radius:10px;padding:22px;display:grid;gap:8px;align-content:start}
-.card p{margin:0;color:var(--muted);font-size:15.5px}
-.chip{justify-self:start;font-weight:700;font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;background:var(--blue);color:#fff;padding:4px 10px;border-radius:5px}
-.chip.y{background:var(--hl);color:var(--plum)}
-.chip.p{background:var(--plum);color:#fff}
-.check{display:flex;flex-wrap:wrap;gap:10px;margin:22px 0 0;padding:0;list-style:none}
-.check li{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px;font-weight:700;font-size:15px}
-.check li span{color:var(--blue);font-family:var(--display);margin-right:6px}
-.clients{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px;padding:0;list-style:none}
-.clients li{background:var(--sticky-lt);border-radius:5px;padding:6px 12px;font-size:14.5px}
-
-.quote{border:2px solid var(--plum);border-radius:12px;padding:30px;display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;align-items:center}
-@media (max-width:860px){.quote{grid-template-columns:1fr}}
-.quote p{margin:0;color:var(--muted)}
-.quote ul{margin:0;padding-left:20px;display:grid;gap:6px}
-.fine{margin-top:18px;font-size:14.5px;color:var(--muted);max-width:80ch}
-
-.free{background:var(--plum);color:#fff;border-radius:12px;padding:34px;display:grid;gap:14px}
-.free h2{color:#fff}
-.free p{margin:0;max-width:64ch;color:var(--lav)}
-.free a:not(.btn){color:var(--hl)}
-.free .kicker{color:var(--hl)}
-
-.faq{display:grid;grid-template-columns:1fr 1fr;gap:28px 40px}
-@media (max-width:860px){.faq{grid-template-columns:1fr}}
-.faq h3{font-size:17px;margin-bottom:6px}
-.faq p{margin:0;color:var(--muted);font-size:15.5px}
-
-footer{background:var(--plum);color:var(--lav);padding:36px 0 26px;font-size:14.5px}
-footer .row{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;align-items:center}
-footer a{color:var(--lav)}
-footer a:hover{color:#fff}
-.foot-brand{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-.foot-brand .logo-mark{width:28px;height:28px}
-.foot-brand .logo-word{font-size:19px}
-.fine-foot{margin-top:14px;font-size:13.5px;opacity:.85}
-@media (max-width:640px){body{font-size:16px} section{padding:52px 0} .stats{margin-top:-26px}}
-</style>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/css/site.css">
 </head>
 <body>
-<div class="band">
+<a class="skip" href="#main">Skip to content</a>
+<div class="util"><div class="wrap">
+  <span class="tag">Ready-to-teach CTE business courses for grades 9 to 12</span>
+  <nav aria-label="Utility">
+    <a href="/free-resources/">Free resources</a>
+    <a href="/contact/">Contact us</a>
+    <a href="/account/" data-acct><span class="lbl">Log in</span></a>
+  </nav>
+</div></div>
+<header class="site-header">
   <div class="wrap">
-    <header class="top">
-      <a class="edc-brand" href="/" id="top" aria-label="Edcomplish home"><svg class="logo-mark" viewBox="24 24 146 146" aria-hidden="true" focusable="false"><g id="edc-mark"><mask id="lmh" maskUnits="userSpaceOnUse"><rect x="0" y="0" width="200" height="200" fill="#fff"/><circle cx="137" cy="137" r="33" fill="#000"/></mask><g mask="url(#lmh)"><rect x="24" y="24" width="132" height="132" rx="30" fill="#FFFFFF"/><path fill="#1F3864" d="M88.5 116.2Q78.5 116.2 71.1 112.4Q63.6 108.6 59.5 102Q55.4 95.4 55.4 87Q55.4 78.6 59.4 72Q63.4 65.4 70.5 61.7Q77.6 58 86.4 58Q94.7 58 101.6 61.4Q108.5 64.7 112.5 71.3Q116.6 77.8 116.6 87.2Q116.6 88.2 116.5 89.6Q116.4 90.9 116.3 92.1H71.6V81.7H105.8L98.3 84.6Q98.4 80.8 96.9 77.9Q95.4 75.1 92.7 73.6Q90.1 72 86.5 72Q83 72 80.3 73.6Q77.7 75.1 76.2 78Q74.8 80.9 74.8 84.7V87.7Q74.8 91.9 76.5 94.9Q78.2 97.9 81.4 99.5Q84.6 101.1 89.1 101.1Q93.3 101.1 96.2 99.9Q99.2 98.7 102.1 96.3L112.5 107.1Q108.5 111.5 102.5 113.9Q96.6 116.2 88.5 116.2Z"/></g><circle cx="137" cy="137" r="28" fill="#F28C28"/><path d="M3 9.5 L9.5 15.5 L21.5 2.5" transform="translate(122 126) scale(1.2)" fill="none" stroke="#fff" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/></g></svg><span class="logo-word"><span class="ed">ed</span>complish</span><span class="edc-sep" aria-hidden="true"></span><span class="mark">PROMPT TO PAYCHECK</span></a>
-      <nav aria-label="Sections">
-        <a href="#ai">AI use</a>
-        <a href="#workflow-project">Workflow Project</a>
-        <a href="#pricing">Pricing</a>
-        <a href="#faq">FAQ</a>
-        <a href="/#courses">All courses</a>
-      </nav>
-      <a class="btn btn-primary" href="/free-unit-1/">Get Unit 1 free</a>
-    </header>
-    <div class="hero">
-      <div class="kicker">Applied AI for business and careers, grades 9 to 12</div>
-      <h1>Students use AI for <mark>real work</mark>, and learn to tell when it's wrong.</h1>
-      <p class="byline">Prompt to Paycheck: AI at Work, an Edcomplish course</p>
-      <p>A full-semester course where students research, write, analyze data, create marketing content and design a customer service chatbot with AI as a working partner. Built for a business or CTE teacher with no AI or programming background.</p>
-      <div class="cta">
-        <a class="btn btn-primary" href="/free-unit-1/">Try Unit 1 free</a>
-        <a class="btn btn-ghost" href="#pricing">Request a quote</a>
-      </div>
-      <div class="track-box" role="img" aria-label="Semester timeline from Day 1 to Day 90: milestones M1 on Day 19, M2 on Day 29, M3 on Day 38, M4 on Day 47, midterm on Day 50, M5 on Day 59, M6 on Day 69, M7 on Day 82, Demo Days 85 to 86 and the final on Day 89.">
-        <div class="track">
-          <div class="rail"></div><div class="fill"></div>
-          <div class="ends l">Day 1</div><div class="ends r">Day 90</div>
-          <div class="stop" style="left:21.1%"><b>M1</b>Task audit<br>Day 19<i class="dot"></i></div>
-          <div class="stop down" style="left:32.2%"><i class="dot"></i><b>M2</b>Messages<br>Day 29</div>
-          <div class="stop" style="left:42.2%"><b>M3</b>Data<br>Day 38<i class="dot"></i></div>
-          <div class="stop down" style="left:52.2%"><i class="dot"></i><b>M4</b>Marketing<br>Day 47</div>
-          <div class="stop exam" style="left:58.5%"><b>Midterm</b>Day 50<i class="dot"></i></div>
-          <div class="stop down" style="left:65.5%"><i class="dot"></i><b>M5</b>Chatbot<br>Day 59</div>
-          <div class="stop" style="left:76.7%"><b>M6</b>Risks and policy<br>Day 69<i class="dot"></i></div>
-          <div class="stop down" style="left:85.5%"><i class="dot"></i><b>M7</b>Playbook<br>Day 82</div>
-          <div class="stop big" style="left:94.4%"><b>Demo Day</b>Days 85 to 86<i class="dot"></i></div>
+    <a class="brand" href="/" aria-label="Edcomplish home"><img src="/assets/img/edcomplish-logo.svg" alt="Edcomplish" width="147" height="40"></a>
+    <button class="menu-btn" aria-label="Menu" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="mainnav" aria-label="Main">
+      <div class="dd">
+        <button aria-expanded="false" aria-haspopup="true">Courses</button>
+        <div class="dd-menu">
+          <a href="/venture-lab/"><span class="cicon vl">VL</span><span><b>Venture Lab</b><span>Entrepreneurship. Teams build and pitch a real business plan.</span></span></a>
+          <a href="/prompt-to-paycheck/"><span class="cicon pp">PP</span><span><b>Prompt to Paycheck: AI at Work</b><span>Applied AI for business and careers, with a client project.</span></span></a>
+          <a class="all" href="/#courses">Compare all courses</a>
         </div>
       </div>
+      <a href="/free-resources/">Free Resources</a>
+      <a href="/#pricing">Pricing</a>
+      <a href="/#about">About</a>
+      <a href="/contact/">Contact</a>
+    </nav>
+    <div class="hdr-right">
+      <a class="acct-link" href="/account/" data-acct><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-4 4-6 8-6s7 2 8 6"/></svg><span class="lbl">Log in</span></a>
+      <a class="btn btn-quote" href="/contact/#quote">Get a Quote</a>
     </div>
   </div>
+</header>
+<main id="main">
+<section class="hero"><div class="wrap">
+  <div class="copy">
+    <nav class="crumbs" aria-label="Breadcrumb"><a href="/">Home</a><span>/</span><a href="/#courses">Courses</a><span>/</span><span>Prompt to Paycheck</span></nav>
+    <span class="eyebrow tag-pp">Applied AI for business and careers, grades 9 to 12</span>
+    <h1>Prompt to Paycheck: students use AI for real work, and learn when it's wrong</h1>
+    <p class="lead">A full-semester course where students research, write, analyze data, create marketing content and design a customer service chatbot with AI as a working partner. Built for a business or CTE teacher with no AI or programming background.</p>
+    <div class="actions"><a class="btn btn-primary" href="#free-materials">Get free Unit 1</a><a class="btn btn-quote" href="/contact/#quote">Get a Quote</a></div>
+  </div>
+  <div class="facts">
+    <img src="/assets/img/pp-todays-plan.jpg" alt="Today&#x27;s Plan slide for Prompting Basics with learning targets" style="border-radius:8px;border:1px solid var(--line)">
+    <dl><dt>Grades</dt><dd>9 to 12, mainly 10 to 12</dd><dt>Length</dt><dd>One semester, 90 lessons of about 50 minutes</dd><dt>Format</dt><dd>Editable Google Docs, Slides and Sheets</dd><dt>Project</dt><dd>Workflow Playbook and Demo Day</dd><dt>AI access</dt><dd>Works with any approved tool, or none</dd><dt>Available</dt><dd>2027-28 school year</dd></dl>
+  </div>
+</div></section>
+
+<section class="section"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">What's included</span><h2>Every day is planned, so a new teacher can run it as written.</h2></div>
+  <div class="grid g3"><div class="card"><div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="13" rx="2"/><path d="M8 21h8M12 17v4"/></svg></div><h3>A slide deck for every lesson</h3><p>Bell ringer first, today's plan and learning targets second, exit ticket last, with read-aloud speaker notes.</p></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M4 5a2 2 0 0 1 2-2h12v18H6a2 2 0 0 1-2-2z"/><path d="M8 7h6M8 11h6"/></svg></div><h3>Teacher guides</h3><p>Minute-by-minute plans, the three AI modes for each lesson, differentiation notes and standards codes by day.</p></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></div><h3>Student materials</h3><p>Guided notes, worksheets, made-up data sets and printed output cards for classrooms with no AI access.</p></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M9 11l2 2 4-4"/><rect x="4" y="3" width="16" height="18" rx="2"/></svg></div><h3>Assessments</h3><p>Unit tests and quizzes, a midterm and a final with keys, and question banks for Google Forms or Kahoot.</p></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24"><rect x="5" y="7" width="14" height="12" rx="3"/><path d="M12 3v4M9 12h.01M15 12h.01M9 16h6"/></svg></div><h3>Tool Notes for every unit</h3><p>Everything tool-specific lives in one doc per unit, refreshed each summer, so most lessons never go stale.</p></div><div class="card"><div class="ico"><svg viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/></svg></div><h3>Course documents</h3><p>Syllabus, pacing calendar, classroom AI-use agreement, parent letter about AI, vocabulary list and standards maps.</p></div></div>
+</div></section>
+
+<section class="section soft"><div class="wrap"><div class="row">
+      <div class="media"><img src="/assets/img/pp-four-parts.jpg" alt="Slide showing the four parts of a strong prompt" loading="lazy"></div>
+      <div class="text"><span class="eyebrow">Prompting</span><h2>Clear prompts: role, task, context and format</h2><p class="lead">Students learn to give AI a clear role, task, context and format, and to decide when a task should not use AI at all.</p><ul class="checks"><li>Practice with a made-up client business</li><li>Weak versus strong prompt comparisons</li><li>Prompt Library built across the semester</li></ul></div>
+    </div><div class="row flip">
+      <div class="media"><img src="/assets/img/pp-check-it.jpg" alt="Slide listing the five Check It questions" loading="lazy"></div>
+      <div class="text"><span class="eyebrow">Judgment</span><h2>The Check It routine, taught in every unit</h2><p class="lead">Does it answer the task? Is it true? Is it fair? Is it safe to share? Does it sound like us? Then students accept, revise or reject the output and log why.</p><ul class="checks"><li>The same five questions in every unit</li><li>Check It logs as graded classwork</li><li>Output cards for no-AI classrooms</li></ul></div>
+    </div><div class="row">
+      <div class="media"><img src="/assets/img/pp-teacher-guide.jpg" alt="Unit 1 Teacher Guide first page" loading="lazy"></div>
+      <div class="text"><span class="eyebrow">Teacher guides</span><h2>No AI background needed</h2><p class="lead">Each Teacher Guide explains every idea in plain words and gives the three ways to run each lesson: student hands-on, teacher demo or printed output cards.</p><ul class="checks"><li>Minute-by-minute timing with slide numbers</li><li>Safety rules in every lesson</li><li>Standards codes by day</li></ul></div>
+    </div></div></section>
+
+<section class="section" id="course-map"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Course map</span><h2>Eight units, one semester, one client project</h2><p class="lead">Every unit ends with a capstone milestone, so by Week 16 each team has built most of its Workflow Playbook.</p></div>
+  <div class="tbl"><table><thead><tr><th>Unit</th><th>Title</th><th>Days</th><th>Capstone milestone</th></tr></thead><tbody>
+  <tr><td class="n">1</td><td>AI at Work Starts Here</td><td class="n">1 to 10</td><td>Launch: AI at Work Interview</td></tr><tr><td class="n">2</td><td>Research and Summarizing</td><td class="n">11 to 20</td><td>M1: Team contract, client pick, Job Task Audit</td></tr><tr><td class="n">3</td><td>Professional Writing and Communication</td><td class="n">21 to 30</td><td>M2: Prompt Library and client message set</td></tr><tr><td class="n">4</td><td>Data and Spreadsheets</td><td class="n">31 to 39</td><td>M3: Client data task with check log</td></tr><tr><td class="n">5</td><td>Marketing and Content Creation</td><td class="n">40 to 48</td><td>M4: Client content set with rights check</td></tr><tr class="hi"><td class="n">Midterm</td><td>Review and Midterm Exam</td><td class="n">49 to 50</td><td></td></tr><tr><td class="n">6</td><td>Customer Service, Chatbots and Productivity</td><td class="n">51 to 60</td><td>M5: Chatbot script and time study</td></tr><tr><td class="n">7</td><td>Responsible AI</td><td class="n">61 to 70</td><td>M6: Risks, safeguards and client AI policy</td></tr><tr><td class="n">8</td><td>Your Career with AI</td><td class="n">71 to 78</td><td>Personal career plan</td></tr><tr><td class="n">Capstone</td><td>Capstone Studio and Demo Day</td><td class="n">79 to 87</td><td>M7: Workflow Playbook, then Demo Day</td></tr><tr class="hi"><td class="n">Final</td><td>Final Exam and Course Wrap-Up</td><td class="n">88 to 90</td><td></td></tr>
+  </tbody></table></div>
+</div></section>
+
+<section class="section soft" id="project"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">The Workflow Project</span><h2>Teams build an AI Workflow Playbook for a client, then demo it to a panel</h2><p class="lead">Teams of two or three pick a fictional client from the Client Brief library: a dental office, a credit union branch, a coffee pop-up and more. Each brief has made-up data that is safe to put into an AI tool.</p></div>
+  <div class="tbl"><table><thead><tr><th>Milestone</th><th>Due</th><th>What teams turn in</th><th>Becomes this section</th></tr></thead><tbody>
+  <tr><td class="n">M1</td><td class="n">Day 19</td><td>Team contract, client pick, Job Task Audit and a research brief with checked sources</td><td>Client and Task Audit</td></tr><tr><td class="n">M2</td><td class="n">Day 29</td><td>Prompt Library and three client messages, each with the AI draft, the edit and a Check It log</td><td>Communication Workflow</td></tr><tr><td class="n">M3</td><td class="n">Day 38</td><td>Cleaned client data, checked formulas, one honest chart and a recommendation memo</td><td>Data Workflow</td></tr><tr><td class="n">M4</td><td class="n">Day 47</td><td>Two weeks of client social posts, one AI-assisted image, AI labels and a rights check</td><td>Marketing Workflow</td></tr><tr><td class="n">M5</td><td class="n">Day 59</td><td>FAQ knowledge base, chatbot script with a human handoff, test log and a time study</td><td>Customer Service and Time Study</td></tr><tr><td class="n">M6</td><td class="n">Day 69</td><td>Risk list, safeguards for each workflow and a one-page AI-use policy for the client</td><td>Risks, Safeguards and Policy</td></tr><tr><td class="n">M7</td><td class="n">Day 82</td><td>Complete, revised Workflow Playbook with time saved and recommendations</td><td>The full Playbook</td></tr><tr class="hi"><td class="n">Demo</td><td class="n">Days 85 to 86</td><td>A six-minute demo to a panel: the problem, the workflow, proof, time saved and safeguards</td><td>Demo Day</td></tr>
+  </tbody></table></div>
+  
+</div></section>
+
+<section class="section" id="ai"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">How the course handles AI</span><h2>Works with the tool your district approves, or with no tool at all</h2>
+    <p class="lead">Every lesson is tool-neutral and never requires student accounts on a specific product. Students never enter personal information or real customer data, and course materials never collect student data.</p></div>
+  <div class="grid g3">
+    <div class="card"><span class="chip">Student hands-on</span><h3>Your district approved a tool</h3><p>Students who meet the tool's age requirement prompt it themselves, using the course's made-up data sets.</p></div>
+    <div class="card"><span class="chip">Teacher demo</span><h3>No approved student tool</h3><p>The teacher runs the prompts on the projector while students direct, predict and check the results.</p></div>
+    <div class="card"><span class="chip">Output cards</span><h3>No AI in the room</h3><p>Students evaluate printed, pre-generated AI outputs that come with the lesson. No device or account needed.</p></div>
+  </div>
+  <div class="grid g3" style="margin-top:22px">
+    <div class="card"><h3>NBEA 2023</h3><p>128 performance expectations cited across 24 strands in Information Technology, Communication, Career Development, Management and Marketing.</p></div>
+    <div class="card"><h3>AILit Framework</h3><p>All 19 competences in the AILit Framework from the European Commission and OECD.</p></div>
+    <div class="card"><h3>ISTE Standards for Students</h3><p>26 of the 28 indicators, plus a Minnesota crosswalk to the MDE Business, Marketing and IT Frameworks.</p></div>
+  </div>
+</div></section>
+
+<section class="section" id="pricing"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Pricing</span><h2>Licensed per building, with a fresh update every summer</h2><p class="lead">Prompt to Paycheck is a yearly building license for up to 2 teachers, available for the 2027-28 school year.</p></div>
+  <div class="grid g3"><div class="price featured"><span class="eyebrow">Building license</span><div class="amt" style="font-size:32px">Request a quote</div><p>The full course for one building and up to 2 teachers, with teacher onboarding.</p><a class="btn btn-quote" href="/contact/#quote">Get a Quote</a></div>
+    <div class="price"><span class="eyebrow">Summer updates</span><div class="amt" style="font-size:32px">Included</div><p>Each summer update refreshes every unit's Tool Notes, replaces dated examples and output cards, and revises lessons where tools or laws changed.</p></div>
+    <div class="price"><span class="eyebrow">Bundle</span><div class="amt" style="font-size:32px">With Venture Lab</div><p>Business departments can put both courses on one quote.</p><a class="link-arrow" href="/venture-lab/">See Venture Lab</a></div></div>
+  <p class="muted" style="margin-top:20px;font-size:15px;max-width:90ch">Districts pay by purchase order; a W-9 comes with every quote.</p>
+</div></section>
+
+<section class="section soft"><div class="wrap">
+  <div class="free-box" id="free-materials" data-free="pp">
+  <div class="top"><div><h2 style="font-size:28px">Free Unit 1: AI at Work Starts Here</h2><p>Ten class periods: every deck, the teacher guide, guided notes, worksheets, output cards, Tool Notes and the sub plan.</p></div>
+    <span class="chip" style="background:rgba(255,255,255,.14);color:#fff">Free with an account</span></div>
+  <div class="inner"><p class="muted">Loading&hellip;</p></div>
 </div>
+</div></section>
 
-<div class="wrap">
-  <div class="stats">
-    <div class="stat"><div class="n"><span>90</span></div><div class="l">lesson days, about 50 minutes each</div></div>
-    <div class="stat"><div class="n"><span>8</span></div><div class="l">units, plus a midterm, a capstone and a final</div></div>
-    <div class="stat"><div class="n"><span>3</span></div><div class="l">ways to run every lesson, including one with no AI access</div></div>
-    <div class="stat"><div class="n"><span>128</span></div><div class="l">NBEA 2023 performance expectations cited, across 24 strands</div></div>
-  </div>
-</div>
+<section class="section" id="faq"><div class="wrap">
+  <div class="sec-head"><span class="eyebrow">Questions</span><h2>Common questions from teachers and CTE directors</h2></div>
+  <div class="faq"><details><summary>Do students need AI accounts?</summary><p>No. Every lesson has a teacher demo mode and an output cards mode, so the course works even if students have no approved AI tool.</p></details><details><summary>Do I need to know how AI works?</summary><p>No. The course is built for a business or CTE teacher with no AI or programming background. Speaker notes explain each idea in plain words.</p></details><details><summary>Is this a computer science course?</summary><p>No. It is a project-based course in applied job skills: using AI to do work well and checking what it produces. Students do not build AI or write code.</p></details><details><summary>What about student privacy?</summary><p>Students never put personal or real customer data into an AI tool, all practice data is made up, and the materials never collect student data. A classroom AI-use agreement adapts to your district's policy.</p></details><details><summary>What happens when the tools change?</summary><p>Anything tool-specific, like screens and button names, lives in one Tool Notes doc per unit. The summer update replaces those, so most lessons carry over unchanged.</p></details><details><summary>Can it fit our calendar?</summary><p>Yes. The pacing calendar fills in your dates, and review and studio days are the flex days. Trimester schools can run Units 1 to 7 with a shorter capstone.</p></details></div>
+</div></section>
 
-<section id="included">
-  <div class="wrap grid2">
-    <div>
-      <div class="sec-head"><div class="kicker">What's included</div><h2>Every day is planned, so a new teacher can run it as written.</h2></div>
-      <ul class="list">
-        <li><span class="tag">1</span><div><strong>A slide deck for every lesson.</strong> Bell ringer first, today's plan and learning targets second, exit ticket last, with speaker notes you can read aloud.</div></li>
-        <li><span class="tag">2</span><div><strong>Teacher guides.</strong> Minute-by-minute plans, the three AI modes for each lesson, differentiation notes and standards codes by day.</div></li>
-        <li><span class="tag">3</span><div><strong>Student materials.</strong> Guided notes, worksheets, made-up data sets and printed output cards for classrooms with no AI access.</div></li>
-        <li><span class="tag">4</span><div><strong>Assessments.</strong> Unit tests and quizzes, a midterm and a final with keys, and question banks ready for Google Forms or Kahoot.</div></li>
-        <li><span class="tag">5</span><div><strong>Tool Notes and a sub plan for every unit.</strong> Everything tool-specific lives in one doc per unit, and every sub plan works without AI.</div></li>
-        <li><span class="tag">6</span><div><strong>Course documents.</strong> Syllabus, pacing calendar, classroom AI-use agreement, parent letter about AI, vocabulary list and standards maps.</div></li>
-      </ul>
-    </div>
-    <div class="sticky" aria-label="Course goals">
-      <div class="kicker">By the end, students can</div>
-      <ol>
-        <li>Write prompts with a clear role, task, context and format.</li>
-        <li>Check every AI output, then accept, revise or reject it.</li>
-        <li>Research, write and analyze data with AI help, and verify it.</li>
-        <li>Spot bias, privacy and security risks and write an AI-use policy.</li>
-        <li>Explain how AI is changing jobs, and plan their own next steps.</li>
-        <li>Design and present an AI-assisted workflow for a business.</li>
-      </ol>
-    </div>
-  </div>
-</section>
-
-<section id="course-map" class="tint">
+<section class="section"><div class="wrap"><div class="cta-band">
+  <div><h2>Ready to see it with your students?</h2><p>Create a free account to download Unit 1, or ask us for a quote for your building or district.</p></div>
+  <div class="actions"><a class="btn btn-white" href="/free-resources/">Get free Unit 1</a><a class="btn btn-quote" href="/contact/#quote">Get a Quote</a></div>
+</div></div></section>
+</main>
+<footer class="site-footer">
   <div class="wrap">
-    <div class="sec-head"><div class="kicker">Course map</div><h2>Eight units, one semester, one client project.</h2><p class="lead">Every unit ends with a capstone milestone, so by Week 16 each team has built most of its Workflow Playbook. Review and studio days are the flex days if your calendar runs short.</p></div>
-    <div class="tbl-box">
-      <table>
-        <thead><tr><th>Unit</th><th>Title</th><th>Days</th><th>Capstone milestone</th></tr></thead>
-        <tbody>
-<tr><td><span class="code">1</span></td><td>AI at Work Starts Here</td><td class="num">1 to 10</td><td>Launch: AI at Work Interview</td></tr>
-<tr><td><span class="code">2</span></td><td>Research and Summarizing</td><td class="num">11 to 20</td><td>M1: Team contract, client pick, Job Task Audit</td></tr>
-<tr><td><span class="code">3</span></td><td>Professional Writing and Communication</td><td class="num">21 to 30</td><td>M2: Prompt Library and client message set</td></tr>
-<tr><td><span class="code">4</span></td><td>Data and Spreadsheets</td><td class="num">31 to 39</td><td>M3: Client data task with check log</td></tr>
-<tr><td><span class="code">5</span></td><td>Marketing and Content Creation</td><td class="num">40 to 48</td><td>M4: Client content set with rights check</td></tr>
-<tr class="hi"><td><span class="code">Midterm</span></td><td>Review and Midterm Exam</td><td class="num">49 to 50</td><td></td></tr>
-<tr><td><span class="code">6</span></td><td>Customer Service, Chatbots and Productivity</td><td class="num">51 to 60</td><td>M5: Chatbot script and time study</td></tr>
-<tr><td><span class="code">7</span></td><td>Responsible AI</td><td class="num">61 to 70</td><td>M6: Risks, safeguards and client AI policy</td></tr>
-<tr><td><span class="code">8</span></td><td>Your Career with AI</td><td class="num">71 to 78</td><td>Personal career plan</td></tr>
-<tr><td><span class="code">Capstone</span></td><td>Capstone Studio and Demo Day</td><td class="num">79 to 87</td><td>M7: Workflow Playbook, then Demo Day</td></tr>
-<tr class="hi"><td><span class="code">Final</span></td><td>Final Exam and Course Wrap-Up</td><td class="num">88 to 90</td><td></td></tr>
-        </tbody>
-      </table>
-    </div>
-  </div>
-</section>
-
-<section id="ai">
-  <div class="wrap">
-    <div class="sec-head"><div class="kicker">How the course handles AI</div><h2>Works with the tool your district approves, or with <mark>no tool at all.</mark></h2><p class="lead">Every lesson is tool-neutral and never requires student accounts on a specific product. Each lesson runs in one of three modes.</p></div>
-    <div class="cards3">
-      <div class="card"><span class="chip">Student hands-on</span><h3>Your district approved a tool</h3><p>Students who meet the tool's age requirement prompt it themselves, using the course's made-up data sets.</p></div>
-      <div class="card"><span class="chip y">Teacher demo</span><h3>No approved student tool</h3><p>The teacher runs the prompts on the projector while students direct, predict and check the results.</p></div>
-      <div class="card"><span class="chip p">Output cards</span><h3>No AI in the room</h3><p>Students evaluate printed, pre-generated AI outputs that come with the lesson. No device or account needed.</p></div>
-    </div>
-    <p class="fine"><b>Safety rules in every lesson:</b> students never enter personal information, real customer data or other students' information into an AI tool. All practice data is made up, and course materials never collect student data.</p>
-    <h3 style="margin-top:36px">The Check It routine, taught in every unit</h3>
-    <ul class="check">
-      <li><span>1</span>Does it answer the task?</li>
-      <li><span>2</span>Is it true?</li>
-      <li><span>3</span>Is it fair?</li>
-      <li><span>4</span>Is it safe to share?</li>
-      <li><span>5</span>Does it sound like us?</li>
-    </ul>
-    <p class="fine">Then students accept, revise or reject the output and log why.</p>
-  </div>
-</section>
-
-<section id="workflow-project" class="tint">
-  <div class="wrap">
-    <div class="sec-head"><div class="kicker">The Workflow Project</div><h2>Teams build an AI Workflow Playbook for a client, then demo it to a panel.</h2><p class="lead">Teams of two or three pick a fictional client from the course's Client Brief library. Each brief has an owner profile, daily tasks and made-up data that is safe to put into an AI tool. Each milestone becomes a section of the Playbook.</p></div>
-    <div class="tbl-box">
-      <table>
-        <thead><tr><th>Milestone</th><th>Due</th><th>What teams turn in</th><th>Becomes this Playbook section</th></tr></thead>
-        <tbody>
-<tr><td><span class="code">M1</span></td><td class="num">Day 19</td><td>Team contract, client pick, Job Task Audit of ten client tasks, and a research brief with checked sources</td><td>Client and Task Audit</td></tr>
-<tr><td><span class="code">M2</span></td><td class="num">Day 29</td><td>Prompt Library and three client messages, each with the AI draft, the edited version and a Check It log</td><td>Communication Workflow</td></tr>
-<tr><td><span class="code">M3</span></td><td class="num">Day 38</td><td>Cleaned client data, checked formulas, one honest chart and a one-page recommendation memo</td><td>Data Workflow</td></tr>
-<tr><td><span class="code">M4</span></td><td class="num">Day 47</td><td>Two weeks of client social posts, one AI-assisted image, AI labels and a rights check</td><td>Marketing Workflow</td></tr>
-<tr><td><span class="code">M5</span></td><td class="num">Day 59</td><td>FAQ knowledge base, chatbot script with a human handoff, test case log and a time study</td><td>Customer Service and Time Study</td></tr>
-<tr><td><span class="code">M6</span></td><td class="num">Day 69</td><td>Risk list, safeguards for each workflow and a one-page AI-use policy for the client</td><td>Risks, Safeguards and Policy</td></tr>
-<tr><td><span class="code">M7</span></td><td class="num">Day 82</td><td>Complete, revised Workflow Playbook with time saved and recommendations</td><td>The full Playbook</td></tr>
-<tr class="hi"><td><span class="code">Demo</span></td><td class="num">Days 85 to 86</td><td>A six-minute demo to a panel: the problem, the workflow, proof it works, time saved and safeguards, then panel questions</td><td>Demo Day</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <h3 style="margin-top:32px">Client briefs include</h3>
-    <ul class="clients"><li>Heating and cooling company</li><li>Dental office</li><li>Credit union branch</li><li>Small marketing agency</li><li>Regional grocery store</li><li>Coffee and drink pop-up</li><li>Factory scheduling office</li><li>Nonprofit food shelf</li><li>Landscaping and snow removal</li><li>Hospital billing office</li></ul>
-    <p class="fine">Demo Day panels can include business owners, CTE advisory committee members, district technology staff and administrators. The teacher guide includes a panel packet and score sheet.</p>
-  </div>
-</section>
-
-<section id="standards">
-  <div class="wrap">
-    <div class="sec-head"><div class="kicker">Standards you can show</div><h2>Mapped to three frameworks, code by code.</h2></div>
-    <div class="cards3">
-      <div class="card"><h3>NBEA 2023</h3><p>128 performance expectations cited across 24 strands in Information Technology, Communication, Career Development, Management and Marketing.</p></div>
-      <div class="card"><h3>AILit Framework</h3><p>All 19 competences in the AILit Framework from the European Commission and OECD: engage with, create with, manage and shape AI.</p></div>
-      <div class="card"><h3>ISTE Standards for Students</h3><p>26 of the 28 indicators. Every unit teacher guide lists the exact codes for each lesson day.</p></div>
-    </div>
-    <p class="fine"><b>Minnesota:</b> a crosswalk maps the course to the MDE Business, Marketing and Information Technology Frameworks, including each cluster's Employability Skills strands, so your district can choose the course code that fits its program.</p>
-  </div>
-</section>
-
-<section id="pricing">
-  <div class="wrap">
-    <div class="sec-head"><div class="kicker">Pricing</div><h2>Licensed per building, with a fresh update every summer.</h2></div>
-    <div class="quote">
-      <div style="display:grid;gap:14px">
-        <p>Prompt to Paycheck is a yearly building license for up to 2 teachers, available for the 2027-28 school year. AI changes fast, so each summer update refreshes every unit's Tool Notes, replaces dated examples and output cards, and revises lessons where tools or laws have changed.</p>
-        <ul>
-          <li>Bundle it with <a href="/venture-lab/">Venture Lab</a> for your business department</li>
-          <li>Districts pay by purchase order; a W-9 comes with every quote</li>
-        </ul>
+    <div class="cols">
+      <div style="display:grid;gap:16px;align-content:start">
+        <a href="/" aria-label="Edcomplish home"><img class="logo" src="/assets/img/edcomplish-logo-reversed.svg" alt="Edcomplish" width="147" height="40"></a>
+        <p>Full-semester, ready-to-teach business courses for high school CTE programs.</p>
+        <p><a href="mailto:info@edcomplish.com">info@edcomplish.com</a></p>
       </div>
-      <div style="display:grid;gap:12px;justify-items:start">
-        <h3>Request a quote</h3>
-        <p>Email us your school name and how many teachers would use the course.</p>
-        <a class="btn btn-blue" href="mailto:info@edcomplish.com?subject=Prompt%20to%20Paycheck%20quote">Email info@edcomplish.com</a>
-      </div>
+      <div><h4>Courses</h4><ul><li><a href="/venture-lab/">Venture Lab</a></li><li><a href="/prompt-to-paycheck/">Prompt to Paycheck</a></li><li><a href="/#courses">Compare courses</a></li></ul></div>
+      <div><h4>Free resources</h4><ul><li><a href="/free-resources/">Free Unit 1 samples</a></li><li><a href="/account/?mode=signup">Create an account</a></li><li><a href="/account/" data-acct><span class="lbl">Log in</span></a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="/#about">About</a></li><li><a href="/contact/">Contact us</a></li><li><a href="/contact/#quote">Get a quote</a></li><li><a href="/privacy/">Privacy policy</a></li></ul></div>
     </div>
+    <div class="bottom"><span>&copy; 2026 Edcomplish LLC. All rights reserved.</span><span><a href="/privacy/">Privacy</a></span></div>
   </div>
-</section>
-
-<section id="unit-1">
-  <div class="wrap">
-    <div class="free" id="contact">
-      <div class="kicker">Try it first</div>
-      <h2>Teach Unit 1 free: AI at Work Starts Here.</h2>
-      <p>Ten class periods with every deck, the teacher guide, guided notes, worksheets, output cards, Tool Notes and the sub plan. Fill in a short form and download it right away, as editable Google copies or as PDFs.</p>
-      <p><a class="btn btn-primary" href="/free-unit-1/">Get Unit 1 free</a></p>
-      <p>Want the unit test and answer keys? Email <a href="mailto:info@edcomplish.com">info@edcomplish.com</a> from your school address and we will send them.</p>
-    </div>
-  </div>
-</section>
-
-<section id="faq">
-  <div class="wrap">
-    <div class="sec-head"><div class="kicker">Questions</div><h2>Common questions from teachers and CTE directors</h2></div>
-    <div class="faq">
-      <div><h3>Do students need AI accounts?</h3><p>No. Every lesson has a teacher demo mode and an output cards mode, so the course works even if students have no approved AI tool.</p></div>
-      <div><h3>Do I need to know how AI works?</h3><p>No. The course is built for a business or CTE teacher with no AI or programming background. Speaker notes explain each idea in plain words.</p></div>
-      <div><h3>Is this a computer science course?</h3><p>No. It is a project-based course in applied job skills: using AI to do work well and checking what it produces. Students do not build AI or write code.</p></div>
-      <div><h3>What about student privacy?</h3><p>Students never put personal or real customer data into an AI tool, all practice data is made up, and the materials never collect student data. A classroom AI-use agreement adapts to your district's policy.</p></div>
-      <div><h3>What happens when the tools change?</h3><p>Anything tool-specific, like screens and button names, lives in one Tool Notes doc per unit. The summer update replaces those, so most lessons carry over unchanged.</p></div>
-      <div><h3>Can it fit our calendar?</h3><p>Yes. The pacing calendar fills in your dates, and review and studio days are the flex days. Trimester schools can run Units 1 to 7 with a shorter capstone.</p></div>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="wrap row">
-    <div class="foot-brand"><svg class="logo-mark" viewBox="24 24 146 146" aria-hidden="true" focusable="false"><use href="#edc-mark"/></svg><span class="logo-word"><span class="ed">ed</span>complish</span><span>&nbsp;<a href="mailto:info@edcomplish.com">info@edcomplish.com</a> &nbsp;|&nbsp; edcomplish.com</span></div>
-    <div><a href="/venture-lab/">Venture Lab</a> &nbsp;|&nbsp; <a href="/prompt-to-paycheck/">Prompt to Paycheck</a> &nbsp;|&nbsp; <a href="/free-unit-1/">Free Unit 1</a></div>
-  </div>
-  <div class="wrap fine-foot">Built by a small-business founder with a master's degree in teaching. &copy; 2026 Edcomplish LLC</div>
 </footer>
+<script type="module" src="/assets/js/site.js"></script>
+<script type="module" src="/assets/js/free.js"></script>
 </body>
 </html>
