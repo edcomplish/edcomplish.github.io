@@ -97,7 +97,11 @@ orgSel.addEventListener('change', syncProfileFields);
 
 function fillProfile(user, p) {
   $('#p-name').value = (p && p.name) || user.displayName || '';
-  $('#p-email').value = user.email || '';
+  const em = $('#p-email');
+  em.value = user.email || (p && p.email) || '';
+  em.readOnly = !!user.email;
+  em.style.background = user.email ? 'var(--soft)' : '';
+  $('#h-email').textContent = user.email ? 'This is the email you sign in with.' : '';
   $('#p-phone').value = (p && p.phone) || '';
   roleSel.value = (p && p.role) || '';
   $('#p-roleother').value = (p && p.roleOther) || '';
@@ -117,9 +121,11 @@ $('#f-profile').addEventListener('submit', async (e) => {
   const out = $('#m-profile'); const btn = e.submitter; clear(out);
   const { user, profile } = current;
   if (!user) return;
+  const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test((user.email || $('#p-email').value).trim());
+  if (!emailOk) { msg(out, 'Enter a valid email address.'); $('#p-email').focus(); return; }
   const data = {
     name: $('#p-name').value.trim(),
-    email: user.email || '',
+    email: (user.email || $('#p-email').value).trim(),
     phone: $('#p-phone').value.trim(),
     role: roleSel.value,
     roleOther: roleSel.value === 'Other' ? $('#p-roleother').value.trim() : '',

@@ -18,7 +18,7 @@ service cloud.firestore {
                                'state', 'courses', 'updates', 'createdAt', 'updatedAt',
                                'downloads', 'lastDownloadAt'])
         && d.name is string && d.name.size() > 0 && d.name.size() <= 120
-        && d.email is string && d.email.size() <= 200
+        && d.email is string && d.email.size() > 3 && d.email.size() <= 200
         && d.role is string && d.role.size() > 0 && d.role.size() <= 80
         && d.orgType is string && d.orgType.size() > 0 && d.orgType.size() <= 80
         && d.state is string && d.state.size() > 0 && d.state.size() <= 40
