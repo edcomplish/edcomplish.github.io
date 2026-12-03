@@ -285,3 +285,11 @@ input:focus,select:focus{outline:none;border-color:var(--blue);box-shadow:0 0 0 
 .prose p,.prose li{color:var(--ink)}
 .prose p+p{margin-top:12px}
 .prose ul{padding-left:22px;display:grid;gap:6px}
+
+/* Catalog */
+.dd-head{display:block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--muted);padding:8px 12px 2px}
+.filters{display:flex;flex-wrap:wrap;gap:10px}
+.fchip{font:600 14.5px var(--font);padding:9px 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);cursor:pointer}
+.fchip:hover{border-color:var(--navy)}
+.fchip[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:#fff}
+@media (max-width:640px){.card[style*="grid-template-columns:auto 1fr auto"]{grid-template-columns:1fr!important}}
