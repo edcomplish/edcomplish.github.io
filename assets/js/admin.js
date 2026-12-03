@@ -8,7 +8,7 @@ const COLS = [
   ['Joined', (r) => day(r.createdAt)], ['Name', (r) => r.name], ['Email', (r) => r.email], ['Phone', (r) => r.phone],
   ['Role', (r) => (r.role === 'Other' && r.roleOther ? `Other: ${r.roleOther}` : r.role)], ['School type', (r) => r.orgType],
   ['School or district', (r) => r.orgName], ['State', (r) => r.state], ['Interested in', (r) => (r.courses || []).join('; ')],
-  ['Downloaded', (r) => (r.downloads || []).map((k) => ({ vl: 'Venture Lab', pp: 'Prompt to Paycheck' }[k] || k)).join('; ')], ['Last download', (r) => day(r.lastDownloadAt)], ['Updates OK', (r) => (r.updates ? 'Yes' : 'No')]
+  ['Downloaded', (r) => (r.downloads || []).map((k) => ({ vl: 'Venture Lab', pp: 'Prompt to Paycheck' }[k] || k)).join('; ')], ['Last download', (r) => day(r.lastDownloadAt)], ['Marketing emails', (r) => (r.updates === false ? 'Opted out' : 'Yes')], ['Agreed to terms', (r) => day(r.agreedTermsAt)]
 ];
 let rows = [];
 

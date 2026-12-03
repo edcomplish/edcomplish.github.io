@@ -16,7 +16,8 @@ service cloud.firestore {
     function validProfile(d) {
       return d.keys().hasOnly(['name', 'email', 'phone', 'role', 'roleOther', 'orgType', 'orgName',
                                'state', 'courses', 'updates', 'createdAt', 'updatedAt',
-                               'downloads', 'lastDownloadAt'])
+                               'downloads', 'lastDownloadAt', 'agreedTermsAt', 'termsVersion',
+                               'consentSource', 'emailPrefAt'])
         && d.name is string && d.name.size() > 0 && d.name.size() <= 120
         && d.email is string && d.email.size() > 3 && d.email.size() <= 200
         && d.role is string && d.role.size() > 0 && d.role.size() <= 80
@@ -25,7 +26,8 @@ service cloud.firestore {
         && optStr(d, 'phone', 40) && optStr(d, 'orgName', 200) && optStr(d, 'roleOther', 120)
         && (!('courses' in d) || (d.courses is list && d.courses.size() <= 5))
         && (!('downloads' in d) || (d.downloads is list && d.downloads.size() <= 10))
-        && (!('updates' in d) || d.updates is bool);
+        && (!('updates' in d) || d.updates is bool)
+        && optStr(d, 'termsVersion', 20) && optStr(d, 'consentSource', 80);
     }
     // One profile per signed-in account. Only the owner and Edcomplish admins can read it.
     match /users/{uid} {

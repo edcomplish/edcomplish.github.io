@@ -4,6 +4,7 @@ import { auth, db, A, F, watchUser, profileComplete, isAdmin, signOut } from './
 const $ = (s) => document.querySelector(s);
 const params = new URLSearchParams(location.search);
 const next = params.get('next') && params.get('next').startsWith('/') ? params.get('next') : null;
+const TERMS_VERSION = '2026-12-03';
 const views = ['#v-loading', '#v-auth', '#v-profile', '#v-home'];
 let current = { user: null, profile: null };
 let editing = false;
@@ -110,7 +111,10 @@ function fillProfile(user, p) {
   $('#p-state').value = (p && p.state) || '';
   const courses = (p && p.courses) || [];
   document.querySelectorAll('input[name=course]').forEach((c) => { c.checked = courses.includes(c.value); });
-  $('#p-updates').checked = p ? !!p.updates : false;
+  $('#p-optout').checked = p ? p.updates === false : false;
+  const agreed = !!(p && p.agreedTermsAt);
+  $('#w-terms').classList.toggle('hidden', agreed);
+  $('#p-terms').checked = agreed;
   $('#profile-title').textContent = p ? 'Edit your profile' : 'Tell us about your school';
   $('#p-cancel').classList.toggle('hidden', !profileComplete(p));
   syncProfileFields();
@@ -121,6 +125,7 @@ $('#f-profile').addEventListener('submit', async (e) => {
   const out = $('#m-profile'); const btn = e.submitter; clear(out);
   const { user, profile } = current;
   if (!user) return;
+  if (!$('#p-terms').checked) { msg(out, 'Please agree to the Terms of Use and Privacy Policy to continue.'); $('#p-terms').focus(); return; }
   const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test((user.email || $('#p-email').value).trim());
   if (!emailOk) { msg(out, 'Enter a valid email address.'); $('#p-email').focus(); return; }
   const data = {
@@ -133,10 +138,12 @@ $('#f-profile').addEventListener('submit', async (e) => {
     orgName: $('#p-orgname').value.trim(),
     state: $('#p-state').value,
     courses: [...document.querySelectorAll('input[name=course]:checked')].map((c) => c.value),
-    updates: $('#p-updates').checked,
+    updates: !$('#p-optout').checked,
     updatedAt: F.serverTimestamp()
   };
   if (!profile) data.createdAt = F.serverTimestamp();
+  if (!profile || !profile.agreedTermsAt) { data.agreedTermsAt = F.serverTimestamp(); data.termsVersion = TERMS_VERSION; data.consentSource = 'edcomplish.com account sign-up'; }
+  if (!profile || profile.updates !== data.updates) data.emailPrefAt = F.serverTimestamp();
   busy(btn, true);
   try {
     await F.setDoc(F.doc(db, 'users', user.uid), data, { merge: true });
@@ -158,7 +165,7 @@ function renderHome() {
     ['Role', p.role === 'Other' && p.roleOther ? p.roleOther : p.role],
     ['School type', p.orgType], [p.orgType === 'Homeschool' ? 'Homeschool or co-op' : 'School or district', p.orgName || 'Not given'],
     ['State', p.state], ['Course interest', (p.courses || []).join(', ') || 'None picked'],
-    ['Course updates by email', p.updates ? 'Yes' : 'No']
+    ['Marketing emails', p.updates === false ? 'Off' : 'On']
   ];
   $('#h-profile').innerHTML = rows.map(([k, v]) => `<dt>${k}</dt><dd>${String(v || '').replace(/</g, '&lt;')}</dd>`).join('');
   $('#h-admin').classList.toggle('hidden', !isAdmin(user));
