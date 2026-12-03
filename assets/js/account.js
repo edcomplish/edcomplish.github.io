@@ -111,7 +111,7 @@ function fillProfile(user, p) {
   $('#p-state').value = (p && p.state) || '';
   const courses = (p && p.courses) || [];
   document.querySelectorAll('input[name=course]').forEach((c) => { c.checked = courses.includes(c.value); });
-  $('#p-optout').checked = p ? p.updates === false : false;
+  $('#p-updates').checked = p ? p.updates !== false : true;
   const agreed = !!(p && p.agreedTermsAt);
   $('#w-terms').classList.toggle('hidden', agreed);
   $('#p-terms').checked = agreed;
@@ -138,7 +138,7 @@ $('#f-profile').addEventListener('submit', async (e) => {
     orgName: $('#p-orgname').value.trim(),
     state: $('#p-state').value,
     courses: [...document.querySelectorAll('input[name=course]:checked')].map((c) => c.value),
-    updates: !$('#p-optout').checked,
+    updates: $('#p-updates').checked,
     updatedAt: F.serverTimestamp()
   };
   if (!profile) data.createdAt = F.serverTimestamp();
