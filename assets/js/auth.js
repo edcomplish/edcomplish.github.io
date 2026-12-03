@@ -21,7 +21,7 @@ export async function getProfile(uid) {
 
 // A profile counts as complete when the required fields are filled in.
 export function profileComplete(p) {
-  return !!(p && p.name && p.role && p.orgType && p.state);
+  return !!(p && p.name && p.email && p.role && p.orgType && p.state && p.agreedTermsAt);
 }
 
 // Calls cb({ user, profile }) whenever sign-in state changes. profile is null when missing.

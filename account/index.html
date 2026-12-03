@@ -82,7 +82,7 @@
       <div class="field"><label for="su-pass">Password</label><input id="su-pass" type="password" autocomplete="new-password" minlength="8" required><span class="hint">At least 8 characters.</span></div>
       <div id="m-signup" class="msg" role="alert"></div>
       <button class="btn btn-primary btn-block" type="submit">Create account</button>
-      <p class="hint muted" style="font-size:13.5px">By creating an account you agree to our <a href="/privacy/">privacy policy</a>. Next, we will ask a few questions about your school.</p>
+      <p class="hint muted" style="font-size:13.5px">Next, we will ask a few questions about your school and for your agreement to our <a href="/terms/">Terms of Use</a> and <a href="/privacy/">Privacy Policy</a>.</p>
     </form>
   </div>
 </div>
@@ -109,7 +109,11 @@
       <label class="checkline"><input type="checkbox" name="course" value="Venture Lab"> Venture Lab (entrepreneurship)</label>
       <label class="checkline"><input type="checkbox" name="course" value="Prompt to Paycheck"> Prompt to Paycheck (AI at Work)</label>
     </fieldset>
-    <label class="checkline"><input type="checkbox" id="p-updates"> Email me about course updates and new free materials. You can stop anytime.</label>
+    <div class="note" style="display:grid;gap:10px;color:var(--ink)">
+      <p style="font-size:14.5px">Edcomplish emails account holders about course updates, new free materials and offers. Every email has an unsubscribe link.</p>
+      <label class="checkline"><input type="checkbox" id="p-optout"> Don't send me marketing emails.</label>
+    </div>
+    <label class="checkline" id="w-terms"><input type="checkbox" id="p-terms"> <span>I agree to the <a href="/terms/" target="_blank" rel="noopener">Terms of Use</a> and <a href="/privacy/" target="_blank" rel="noopener">Privacy Policy</a>. <span class="req">*</span></span></label>
     <div id="m-profile" class="msg" role="alert"></div>
     <div class="actions"><button class="btn btn-primary" type="submit">Save and continue</button><button type="button" id="p-cancel" class="btn btn-outline hidden">Cancel</button><button type="button" id="p-signout" class="btn btn-outline" style="margin-left:auto">Sign out</button></div>
   </form>
@@ -140,9 +144,9 @@
       </div>
       <div><h4>Courses</h4><ul><li><a href="/venture-lab/">Venture Lab</a></li><li><a href="/prompt-to-paycheck/">Prompt to Paycheck</a></li><li><a href="/#courses">Compare courses</a></li></ul></div>
       <div><h4>Free resources</h4><ul><li><a href="/free-resources/">Free Unit 1 samples</a></li><li><a href="/account/?mode=signup">Create an account</a></li><li><a href="/account/" data-acct><span class="lbl">Log in</span></a></li></ul></div>
-      <div><h4>Company</h4><ul><li><a href="/#about">About</a></li><li><a href="/contact/">Contact us</a></li><li><a href="/contact/#quote">Get a quote</a></li><li><a href="/privacy/">Privacy policy</a></li></ul></div>
+      <div><h4>Company</h4><ul><li><a href="/#about">About</a></li><li><a href="/contact/">Contact us</a></li><li><a href="/contact/#quote">Get a quote</a></li><li><a href="/terms/">Terms of use</a></li><li><a href="/privacy/">Privacy policy</a></li></ul></div>
     </div>
-    <div class="bottom"><span>&copy; 2026 Edcomplish LLC. All rights reserved.</span><span><a href="/privacy/">Privacy</a></span></div>
+    <div class="bottom"><span>&copy; 2026 Edcomplish LLC. All rights reserved.</span><span><a href="/terms/">Terms</a> &nbsp;|&nbsp; <a href="/privacy/">Privacy</a></span></div>
   </div>
 </footer>
 <script type="module" src="/assets/js/site.js"></script>
