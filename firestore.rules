@@ -17,17 +17,18 @@ service cloud.firestore {
       return d.keys().hasOnly(['name', 'email', 'phone', 'role', 'roleOther', 'orgType', 'orgName',
                                'state', 'courses', 'updates', 'createdAt', 'updatedAt',
                                'downloads', 'lastDownloadAt', 'agreedTermsAt', 'termsVersion',
-                               'consentSource', 'emailPrefAt'])
+                               'consentSource', 'emailPrefAt', 'subjects', 'wish'])
         && d.name is string && d.name.size() > 0 && d.name.size() <= 120
         && d.email is string && d.email.size() > 3 && d.email.size() <= 200
         && d.role is string && d.role.size() > 0 && d.role.size() <= 80
         && d.orgType is string && d.orgType.size() > 0 && d.orgType.size() <= 80
         && d.state is string && d.state.size() > 0 && d.state.size() <= 40
         && optStr(d, 'phone', 40) && optStr(d, 'orgName', 200) && optStr(d, 'roleOther', 120)
-        && (!('courses' in d) || (d.courses is list && d.courses.size() <= 5))
+        && (!('courses' in d) || (d.courses is list && d.courses.size() <= 50))
         && (!('downloads' in d) || (d.downloads is list && d.downloads.size() <= 10))
         && (!('updates' in d) || d.updates is bool)
-        && optStr(d, 'termsVersion', 20) && optStr(d, 'consentSource', 80);
+        && optStr(d, 'termsVersion', 20) && optStr(d, 'consentSource', 80) && optStr(d, 'wish', 300)
+        && (!('subjects' in d) || (d.subjects is list && d.subjects.size() <= 20));
     }
     // One profile per signed-in account. Only the owner and Edcomplish admins can read it.
     match /users/{uid} {
