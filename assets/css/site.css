@@ -15,6 +15,7 @@
   --err:#B42318;
   --vl:#C46A12;          /* Venture Lab tag text (orange family, AA on white) */
   --pp:#2F5BFF;          /* Prompt to Paycheck tag (its course blue) */
+  --mm:#2E7D32;          /* Money Moves tag (its course green, AA on white) */
   --radius:10px;
   --shadow:0 1px 2px rgba(20,40,71,.06),0 8px 24px rgba(20,40,71,.08);
   --font:"Inter","Segoe UI",Roboto,Arial,sans-serif;
@@ -87,6 +88,7 @@ p{margin:0}
 .cicon,.dd-menu .cicon{width:44px;height:44px;border-radius:10px;display:grid;place-items:center;font:800 15px var(--font);color:#fff}
 .cicon.vl{background:var(--navy)}
 .cicon.pp{background:var(--pp)}
+.cicon.mm{background:var(--mm)}
 .hdr-right{margin-left:auto;display:flex;align-items:center;gap:14px}
 .acct-link{font-weight:600;font-size:15.5px;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:8px;padding:8px 10px;border-radius:6px}
 .acct-link:hover{background:var(--soft);color:var(--navy)}
@@ -163,6 +165,7 @@ p{margin:0}
 .course-card .meta{font-size:14px;color:var(--muted)}
 .tag-vl{color:var(--vl)}
 .tag-pp{color:var(--pp)}
+.tag-mm{color:var(--mm)}
 
 /* Stats band */
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
