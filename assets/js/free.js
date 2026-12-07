@@ -14,16 +14,16 @@ function lockedHTML(msg, primary, secondary) {
 function filesHTML(key) {
   const c = RESOURCES[key];
   const groups = c.groups.map((g) => `<div class="files"><h4>${esc(g.name)} (${g.items.length})</h4><ul class="flist">${
-    g.items.map((f) => `<li><span>${esc(f.title)}<span class="k">${f.kind === 'slides' ? 'Google Slides' : 'Google Doc'}</span></span>
+    g.items.map((f) => `<li><span>${esc(f.title)}<span class="k">${({ slides: 'Google Slides', sheet: 'Google Sheet' })[f.kind] || 'Google Doc'}</span></span>
       <a class="btn btn-outline btn-sm" data-dl="${key}" href="${f.url}" target="_blank" rel="noopener" aria-label="Make a copy of ${esc(f.title)}">Make a copy</a></li>`).join('')
   }</ul></div>`).join('');
   return `<div style="display:grid;gap:22px">
     <div class="actions" style="align-items:center;justify-content:space-between">
-      <div><h3>${esc(c.course)}: ${esc(c.unit)}</h3><p class="muted" style="font-size:15px">Every file as a PDF in one ZIP, or a Google copy of each file below.</p></div>
-      <a class="btn btn-primary" data-dl="${key}" href="${c.zip}" download>Download all as PDF (${c.zipSize})</a>
+      <div><h3>${esc(c.course)}: ${esc(c.unit)}</h3><p class="muted" style="font-size:15px">${c.zip ? 'Every file as a PDF in one ZIP, or a Google copy of each file below.' : 'A Google copy of each file below.'}</p></div>
+      ${c.zip ? `<a class="btn btn-primary" data-dl="${key}" href="${c.zip}" download>Download all as PDF (${c.zipSize})</a>` : ''}
     </div>
     ${groups}
-    <p class="note">Sign in to your school Google account before you click Make a copy; each copy lands in your own Drive. Slide copies include the speaker notes; the PDFs do not. Want the Unit 1 test and answer keys? Email <a href="mailto:info@edcomplish.com?subject=${encodeURIComponent(c.course + ' Unit 1 keys')}">info@edcomplish.com</a> from your school address.</p>
+    <p class="note">Sign in to your school Google account before you click Make a copy; each copy lands in your own Drive. Slide copies include the speaker notes${c.zip ? '; the PDFs do not' : ''}. Want the Unit 1 test and answer keys? Email <a href="mailto:info@edcomplish.com?subject=${encodeURIComponent(c.course + ' Unit 1 keys')}">info@edcomplish.com</a> from your school address.</p>
   </div>`;
 }
 

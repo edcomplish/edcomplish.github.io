@@ -285,5 +285,87 @@ export const RESOURCES = {
     ]
    }
   ]
+ },
+ "mm": {
+  "course": "Money Moves",
+  "unit": "Unit 1: Money Moves Starts Here",
+  "groups": [
+   {
+    "name": "Teacher resources",
+    "items": [
+     {
+      "title": "Unit 1 Teacher Guide",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1DHAEtLwBI4xaAGVkh9JWwtr8JZe-NBfK-Kwon5NxuqM/copy"
+     },
+     {
+      "title": "Course Overview for Schools",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1-Bmx8RBC2F3af80r8IRwb-u_uuUde4koT_6sz4o6d88/copy"
+     },
+     {
+      "title": "Schedule Options (Semester, Trimester, Block, Quarter)",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/14t28T_zBQDCDz3aE8wjBJHQ4QAwZkRxMZOGypkLpBb0/copy"
+     },
+     {
+      "title": "Example Money Map: Marcus (finished Financial Life Plan)",
+      "kind": "sheet",
+      "url": "https://docs.google.com/spreadsheets/d/13U2h3Z7HEA6tYU7tGSC_u3lsNLeAwwNzkgvud60UnbQ/copy"
+     }
+    ]
+   },
+   {
+    "name": "Slides",
+    "items": [
+     {
+      "title": "Day 01 Slides: What Money Means to You",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1C8Y85JDMPK6fgQNr0vSOLA-JpUjT19uy_D-u_6HxGcM/copy"
+     },
+     {
+      "title": "Day 04 Slides: SMART Money Goals",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/15Qinue0Ufim96oEzzlHG66HkDct0BawxdhJFVU5y9rY/copy"
+     },
+     {
+      "title": "Day 07 Slides: Draw Your Life Card",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1CWNpwylw51TqiU_axn8ZvIJ6_2EYodZCenLAMdh-pcI/copy"
+     }
+    ]
+   },
+   {
+    "name": "Student handouts",
+    "items": [
+     {
+      "title": "Unit 1 Guided Notes",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1y4oqnp3zdAXWXDE0_JgxUl4dFkZS_EpZ0SZe8HKizzo/copy"
+     },
+     {
+      "title": "Day 01 Money Self-Check",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1ZnO12EO1EBNRUGk4xoLXFvZD_QoaPdhaM1vRs-aOXhY/copy"
+     },
+     {
+      "title": "Day 04 Goal Builder",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1HXPlW3j4vavV3sMtn_1euBh0dh4GIaZKf-69OeutJaA/copy"
+     },
+     {
+      "title": "Day 07 Life Card Profile",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1IYvH3uo4UWI7q3JS1F8TQCUZquR-gl7yvU8jf8RkneM/copy"
+     },
+     {
+      "title": "Life Card Set",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/11Q6IH9n9HtyN5Ss0LDHVBGuGi4b_c_0YjrwkebY1ScU/copy"
+     }
+    ]
+   }
+  ]
  }
+
 };
