@@ -119,6 +119,7 @@ p{margin:0}
 .hero{background:linear-gradient(180deg,var(--soft) 0%,#fff 100%);border-bottom:1px solid var(--line)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:56px;align-items:center;padding-top:72px;padding-bottom:80px}
 .hero .copy{display:grid;gap:22px}
+.hero.solo .wrap{grid-template-columns:minmax(0,860px);padding-bottom:56px}
 .hero h1 .hl{color:var(--blue)}
 .trust{display:flex;gap:22px;flex-wrap:wrap;font-size:14.5px;color:var(--muted);margin-top:4px}
 .trust span{display:inline-flex;align-items:center;gap:8px}
