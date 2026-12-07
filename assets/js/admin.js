@@ -9,7 +9,7 @@ const COLS = [
   ['Role', (r) => (r.role === 'Other' && r.roleOther ? `Other: ${r.roleOther}` : r.role)], ['School type', (r) => r.orgType],
   ['School or district', (r) => r.orgName], ['State', (r) => r.state], ['Interested in', (r) => (r.courses || []).join('; ')],
   ['Subjects', (r) => (r.subjects || []).join('; ')], ['Wish list', (r) => r.wish],
-  ['Downloaded', (r) => (r.downloads || []).map((k) => ({ vl: 'Venture Lab', pp: 'Prompt to Paycheck' }[k] || k)).join('; ')], ['Last download', (r) => day(r.lastDownloadAt)], ['Marketing emails', (r) => (r.updates === false ? 'Opted out' : 'Yes')], ['Agreed to terms', (r) => day(r.agreedTermsAt)]
+  ['Downloaded', (r) => (r.downloads || []).map((k) => ({ vl: 'Venture Lab', pp: 'Prompt to Paycheck', mm: 'Money Moves' }[k] || k)).join('; ')], ['Last download', (r) => day(r.lastDownloadAt)], ['Marketing emails', (r) => (r.updates === false ? 'Opted out' : 'Yes')], ['Agreed to terms', (r) => day(r.agreedTermsAt)]
 ];
 let rows = [];
 
