@@ -30,6 +30,22 @@ service cloud.firestore {
         && optStr(d, 'termsVersion', 20) && optStr(d, 'consentSource', 80) && optStr(d, 'wish', 300)
         && (!('subjects' in d) || (d.subjects is list && d.subjects.size() <= 20));
     }
+    function validEvent(d) {
+      return d.keys().hasOnly(['uid', 'email', 'type', 'path', 'title', 'course', 'file', 'kind', 'url', 'at'])
+        && d.uid == request.auth.uid
+        && d.at == request.time
+        && d.type in ['page_view', 'file_open', 'zip_download', 'sign_up', 'log_in', 'log_out', 'profile_saved']
+        && d.path is string && d.path.size() <= 200
+        && (!('email' in d) || d.email == request.auth.token.email)
+        && optStr(d, 'title', 200) && optStr(d, 'course', 10) && optStr(d, 'file', 200)
+        && optStr(d, 'kind', 20) && optStr(d, 'url', 300);
+    }
+    // Activity log. A signed-in account can add its own records; only admins can read them.
+    // Nobody can change or delete a record from the site, so the log stays complete.
+    match /events/{id} {
+      allow create: if signedIn() && validEvent(request.resource.data);
+      allow read: if isAdmin();
+    }
     // One profile per signed-in account. Only the owner and Edcomplish admins can read it.
     match /users/{uid} {
       allow read: if (signedIn() && request.auth.uid == uid) || isAdmin();

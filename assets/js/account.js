@@ -1,5 +1,6 @@
 // /account/: log in, create an account, fill in the school profile, see your downloads.
 import { auth, db, A, F, watchUser, profileComplete, isAdmin, signOut } from './auth.js';
+import { track } from './track.js';
 
 const $ = (s) => document.querySelector(s);
 const params = new URLSearchParams(location.search);
@@ -43,7 +44,9 @@ async function google(btn, out) {
   try {
     const p = new A.GoogleAuthProvider();
     p.setCustomParameters({ prompt: 'select_account' });
-    await A.signInWithPopup(auth, p);
+    const cred = await A.signInWithPopup(auth, p);
+    const info = A.getAdditionalUserInfo(cred);
+    track(info && info.isNewUser ? 'sign_up' : 'log_in', { kind: 'google' });
   } catch (e) {
     if (e.code === 'auth/popup-blocked') { await A.signInWithRedirect(auth, new A.GoogleAuthProvider()); return; }
     msg(out, nice(e));
@@ -55,7 +58,7 @@ document.querySelectorAll('[data-google]').forEach((b) => b.addEventListener('cl
 $('#f-login').addEventListener('submit', async (e) => {
   e.preventDefault();
   const out = $('#m-login'); const btn = e.submitter; clear(out); busy(btn, true);
-  try { await A.signInWithEmailAndPassword(auth, $('#li-email').value.trim(), $('#li-pass').value); }
+  try { await A.signInWithEmailAndPassword(auth, $('#li-email').value.trim(), $('#li-pass').value); track('log_in', { kind: 'email' }); }
   catch (err) { msg(out, nice(err)); }
   finally { busy(btn, false); }
 });
@@ -70,6 +73,7 @@ $('#f-signup').addEventListener('submit', async (e) => {
   try {
     const cred = await A.createUserWithEmailAndPassword(auth, $('#su-email').value.trim(), $('#su-pass').value);
     if (name) await A.updateProfile(cred.user, { displayName: name });
+    track('sign_up', { kind: 'email' });
     A.sendEmailVerification(cred.user).catch(() => {});
   } catch (err) { msg(out, nice(err)); }
   finally { busy(btn, false); }
@@ -149,6 +153,7 @@ $('#f-profile').addEventListener('submit', async (e) => {
   busy(btn, true);
   try {
     await F.setDoc(F.doc(db, 'users', user.uid), data, { merge: true });
+    await track('profile_saved');
     current.profile = { ...(profile || {}), ...data };
     editing = false;
     if (next) { location.href = next; return; }
@@ -175,10 +180,14 @@ function renderHome() {
   show('#v-home');
 }
 $('#h-edit').addEventListener('click', () => { editing = true; fillProfile(current.user, current.profile); show('#v-profile'); });
-$('#h-signout').addEventListener('click', async () => { await signOut(); });
-$('#p-signout').addEventListener('click', async () => { await signOut(); });
+$('#h-signout').addEventListener('click', async () => { await track('log_out'); await signOut(); });
+$('#p-signout').addEventListener('click', async () => { await track('log_out'); await signOut(); });
 
-A.getRedirectResult(auth).catch((e) => msg($('#m-login'), nice(e)));
+A.getRedirectResult(auth).then((cred) => {
+  if (!cred) return;
+  const info = A.getAdditionalUserInfo(cred);
+  track(info && info.isNewUser ? 'sign_up' : 'log_in', { kind: 'google' });
+}).catch((e) => msg($('#m-login'), nice(e)));
 
 watchUser(({ user, profile }) => {
   current = { user, profile };
