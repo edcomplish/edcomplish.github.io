@@ -1,4 +1,6 @@
 // Runs on every page: menus, then swaps "Log in" for "My account" when signed in.
+import './analytics.js';
+
 const header = document.querySelector('.site-header');
 const menuBtn = document.querySelector('.menu-btn');
 if (menuBtn) {
