@@ -11,7 +11,7 @@ export const firebaseConfig = {
 
 // Google Analytics 4 measurement ID (starts with G-) from the Info@edcomplish.com Google Analytics account.
 // Leave empty to keep analytics off.
-export const GA_MEASUREMENT_ID = '';
+export const GA_MEASUREMENT_ID = 'G-H1WXR4EY6J';
 
 export const SDK = 'https://www.gstatic.com/firebasejs/10.12.2';
 
