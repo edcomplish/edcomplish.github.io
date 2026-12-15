@@ -1,4 +1,6 @@
 // Runs on every page: menus, then swaps "Log in" for "My account" when signed in.
+import './analytics.js';
+
 const header = document.querySelector('.site-header');
 const menuBtn = document.querySelector('.menu-btn');
 if (menuBtn) {
@@ -23,7 +25,12 @@ document.addEventListener('keydown', (e) => { if (e.key === 'Escape') document.q
 // Account links: anything marked data-acct shows "Log in" or "My account".
 try {
   const { watchUser } = await import('./auth.js');
+  let viewLogged = false;
   watchUser(({ user, profile }) => {
+    if (user && !viewLogged) {
+      viewLogged = true;
+      import('./track.js').then(({ track }) => track('page_view', { title: document.title })).catch(() => {});
+    }
     document.querySelectorAll('[data-acct]').forEach((a) => {
       const label = a.querySelector('.lbl') || a;
       if (user) { label.textContent = 'My account'; a.href = '/account/'; }

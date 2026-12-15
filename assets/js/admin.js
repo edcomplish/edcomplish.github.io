@@ -36,5 +36,52 @@ watchUser(async ({ user }) => {
       rows.map((r) => `<tr>${COLS.map((c) => `<td>${esc(c[1](r))}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
     $('#a-csv').classList.remove('hidden');
   } catch (e) { console.error(e); $('#a-msg').textContent = 'Could not load sign-ups. Make sure you signed in with Google as an admin account.'; }
+  loadEvents();
 });
 $('#a-csv').addEventListener('click', csv);
+
+// Account activity: the newest records from the "events" log (see track.js).
+const ACTIONS = { page_view: 'Visited page', file_open: 'Opened file', zip_download: 'Downloaded ZIP', sign_up: 'Created account',
+  log_in: 'Logged in', log_out: 'Logged out', profile_saved: 'Saved profile' };
+const COURSES = { vl: 'Venture Lab', pp: 'Prompt to Paycheck', mm: 'Money Moves' };
+const when = (t) => (t && t.toDate ? t.toDate().toLocaleString('en-US', { year: 'numeric', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) : '');
+const ECOLS = [
+  ['When', (r) => when(r.at)], ['Email', (r) => r.email], ['Action', (r) => ACTIONS[r.type] || r.type],
+  ['Course', (r) => COURSES[r.course] || r.course], ['File or page', (r) => r.file || r.title || ''], ['Page', (r) => r.path],
+  ['Link', (r) => r.url], ['Account ID', (r) => r.uid]
+];
+const EVENT_LIMIT = 2000;
+let events = [];
+
+function shownEvents() {
+  const q = $('#e-filter').value.trim().toLowerCase();
+  return q ? events.filter((r) => (r.email || '').toLowerCase().includes(q)) : events;
+}
+function renderEvents() {
+  const list = shownEvents();
+  $('#e-msg').textContent = `${list.length} records${events.length >= EVENT_LIMIT ? ` (the newest ${EVENT_LIMIT} are loaded)` : ''}.`;
+  $('#e-table').innerHTML = list.length ? `<table><thead><tr>${ECOLS.map((c) => `<th>${c[0]}</th>`).join('')}</tr></thead><tbody>${
+    list.map((r) => `<tr>${ECOLS.map((c) => `<td>${esc(c[1](r))}</td>`).join('')}</tr>`).join('')}</tbody></table>` : '';
+}
+async function loadEvents() {
+  $('#e-msg').textContent = 'Loading activity...';
+  try {
+    const snap = await F.getDocs(F.query(F.collection(db, 'events'), F.orderBy('at', 'desc'), F.limit(EVENT_LIMIT)));
+    events = snap.docs.map((d) => d.data());
+    $('#e-filter-w').classList.remove('hidden');
+    $('#e-csv').classList.remove('hidden');
+    renderEvents();
+  } catch (e) {
+    console.error(e);
+    $('#e-msg').textContent = 'Could not load activity. If this is new, the updated rules may not be published in Firebase yet.';
+  }
+}
+$('#e-filter').addEventListener('input', renderEvents);
+$('#e-csv').addEventListener('click', () => {
+  const q = (v) => `"${String(v ?? '').replace(/"/g, '""')}"`;
+  const lines = [ECOLS.map((c) => q(c[0])).join(',')].concat(shownEvents().map((r) => ECOLS.map((c) => q(c[1](r))).join(',')));
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([lines.join('\r\n')], { type: 'text/csv' }));
+  a.download = `edcomplish-activity-${new Date().toISOString().slice(0, 10)}.csv`;
+  a.click();
+});
