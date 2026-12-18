@@ -9,7 +9,7 @@ const COLS = [
   ['Role', (r) => (r.role === 'Other' && r.roleOther ? `Other: ${r.roleOther}` : r.role)], ['School type', (r) => r.orgType],
   ['School or district', (r) => r.orgName], ['State', (r) => r.state], ['Interested in', (r) => (r.courses || []).join('; ')],
   ['Subjects', (r) => (r.subjects || []).join('; ')], ['Wish list', (r) => r.wish],
-  ['Downloaded', (r) => (r.downloads || []).map((k) => ({ vl: 'Venture Lab', pp: 'Prompt to Paycheck', mm: 'Money Moves' }[k] || k)).join('; ')], ['Last download', (r) => day(r.lastDownloadAt)], ['Marketing emails', (r) => (r.updates === false ? 'Opted out' : 'Yes')], ['Agreed to terms', (r) => day(r.agreedTermsAt)]
+  ['Downloaded', (r) => (r.downloads || []).map((k) => ({ vl: 'Venture Lab', pp: 'Prompt to Paycheck', mm: 'Money Moves', hb: 'Home Base', oo: 'Out on Your Own' }[k] || k)).join('; ')], ['Last download', (r) => day(r.lastDownloadAt)], ['Marketing emails', (r) => (r.updates === false ? 'Opted out' : 'Yes')], ['Agreed to terms', (r) => day(r.agreedTermsAt)]
 ];
 let rows = [];
 
@@ -43,7 +43,7 @@ $('#a-csv').addEventListener('click', csv);
 // Account activity: the newest records from the "events" log (see track.js).
 const ACTIONS = { page_view: 'Visited page', file_open: 'Opened file', zip_download: 'Downloaded ZIP', sign_up: 'Created account',
   log_in: 'Logged in', log_out: 'Logged out', profile_saved: 'Saved profile' };
-const COURSES = { vl: 'Venture Lab', pp: 'Prompt to Paycheck', mm: 'Money Moves' };
+const COURSES = { vl: 'Venture Lab', pp: 'Prompt to Paycheck', mm: 'Money Moves', hb: 'Home Base', oo: 'Out on Your Own' };
 const when = (t) => (t && t.toDate ? t.toDate().toLocaleString('en-US', { year: 'numeric', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) : '');
 const ECOLS = [
   ['When', (r) => when(r.at)], ['Email', (r) => r.email], ['Action', (r) => ACTIONS[r.type] || r.type],
