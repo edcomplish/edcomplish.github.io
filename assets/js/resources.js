@@ -366,6 +366,468 @@ export const RESOURCES = {
     ]
    }
   ]
+ },
+ "hb": {
+  "course": "Home Base",
+  "unit": "Unit 1: Know Yourself",
+  "groups": [
+   {
+    "name": "Teacher resources",
+    "items": [
+     {
+      "title": "Home Base Syllabus",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1Brgo0N5xfl7D32u2nbWbogYhM0PO22WR0Ev1uKP4g7E/copy"
+     },
+     {
+      "title": "Home Base Pacing Calendar",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1Yt9W8ByTfJ9DGe471haavDWHCCrSzG-cOOs8moYHs8o/copy"
+     },
+     {
+      "title": "Unit 1 Outline: Know Yourself",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1WOYKaQ1STJ78zH6U25Qoi3InWrbs0AJwu7Tw_EQaYtQ/copy"
+     },
+     {
+      "title": "Unit 1 Sub Plan: My Values, My Choices",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1GwH4PJWUNZzXCBehY1mcu9g3EDTy2fLf0JlOkkjFdU4/copy"
+     },
+     {
+      "title": "Day 1 Teacher Guide: Welcome to Home Base",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1wJPLfVXjg2uz5iiFgT5R9swcXR2dOIArbEb0LoM9HX8/copy"
+     },
+     {
+      "title": "Day 2 Teacher Guide: The Roles I Play",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1XStcYyD0neq7S1pt4hMSyOnTHPlE1MG4ETsGN5Un3Ck/copy"
+     },
+     {
+      "title": "Day 3 Teacher Guide: Values, What Matters to Me",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1KFQhMejcWL9btf18b8A6Fz9pzPO4cliibC6Z0kpveB8/copy"
+     },
+     {
+      "title": "Day 4 Teacher Guide: Needs and Wants",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1U15xNueBSpE1cfNPkVSkcP6Apbed97Kdtqeb-lQWWYM/copy"
+     },
+     {
+      "title": "Day 5 Teacher Guide: Making Decisions on Purpose",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1Zi8YIurB9bIVE7sBIYCneZWb25TbJMqr5FUcisjD6qc/copy"
+     },
+     {
+      "title": "Day 6 Teacher Guide: Goals That Work, SMART Goals",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1lLmceCh-vlzJfLZFJviDCwZ8sib_eI68yq7f4R36S6c/copy"
+     },
+     {
+      "title": "Day 7 Teacher Guide: Self-Esteem and Self-Image",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1-Be1Nojf4YcHJKbFsIjjzwqNvpwQujOmSSypu2lL32o/copy"
+     },
+     {
+      "title": "Day 8 Teacher Guide: Managing My Time",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1yRkMQTSICAcjUZYjCMrOxlpaDHAL1JhtOQh_u7uRyUA/copy"
+     },
+     {
+      "title": "Day 9 Teacher Guide: Stress and Healthy Coping",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1jzw7SAIV06EOlKLyJFmjBlsQm0F-Z649vOSgz3Rwfnk/copy"
+     }
+    ]
+   },
+   {
+    "name": "Slides",
+    "items": [
+     {
+      "title": "Day 1 Slides: Welcome to Home Base",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1l4ZExzVApl4snzYFYpsiOcwMnVuF2VDksC4kyUOVYvo/copy"
+     },
+     {
+      "title": "Day 2 Slides: The Roles I Play",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/12nvCs90AlrEi8M7ombwzundwSE4uAxO19UVDVMXDzgE/copy"
+     },
+     {
+      "title": "Day 3 Slides: Values, What Matters to Me",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1vLRxktjRyosWdrhQ8morPdoEZPdJeCdSFfe617mAWeE/copy"
+     },
+     {
+      "title": "Day 4 Slides: Needs and Wants",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1kXvx8_vYxtAm3SPR5wXhJxHvRPPNtnssqyi7BNQk8Ps/copy"
+     },
+     {
+      "title": "Day 5 Slides: Making Decisions on Purpose",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1-ieZmcczlAJIv2wbZibvdIg_Qe96-ILTN65M9Kkb2ZQ/copy"
+     },
+     {
+      "title": "Day 6 Slides: Goals That Work, SMART Goals",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1uK_D2Fz9YP634IUXtEDRXvw0oebMOjnucO9o0SFAjSE/copy"
+     },
+     {
+      "title": "Day 7 Slides: Self-Esteem and Self-Image",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1s7x4fWrkC06uEnqVTl0eDifxD5kDNK6aMj4Oo5Cc2xc/copy"
+     },
+     {
+      "title": "Day 8 Slides: Managing My Time",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1vKjHJFA2ZI52ZC5rRmbMWEC1yPZfEjGb2didTDMlC5w/copy"
+     },
+     {
+      "title": "Day 9 Slides: Stress and Healthy Coping",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1-6iv0WctXLIfNN-4ZREUoVRWwLzxoZywsEeFQBBxzhI/copy"
+     },
+     {
+      "title": "Day 10 Slides: Unit 1 Review Game",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1q5n2S1c6TdMrConxeUD4bMTgUFsS-JWu20p5uR7rFFo/copy"
+     },
+     {
+      "title": "Unit 1 Bell Ringers and Exit Tickets",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1hijTqxojGCgNydkOc-LQJqc5Fz3FcZeGGoBgZ6ftFCE/copy"
+     }
+    ]
+   },
+   {
+    "name": "Student handouts",
+    "items": [
+     {
+      "title": "Home Base Life Skills Passport",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1__tzmZO2TNpDbpf3lt03we06sX5K4k8PL_H9A-I5fbc/copy"
+     },
+     {
+      "title": "Day 1 Worksheet: Passport Cover and Class Norms",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1IfbbDcQ90RHy-1vRs1wjlUEPncMi6cMAw3fe3IMF9F0/copy"
+     },
+     {
+      "title": "Day 2 Worksheet: Roles Map and Scenario Cards",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1bn0YHXUj0qoFuFLVmiu9qubN3mNyueclIDIetEuWB14/copy"
+     },
+     {
+      "title": "Day 2 Guided Notes: The Roles I Play",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1tr9xwBDjNhKi8qetEpYlhxN9x5cDmHeIaLbsGeJj5xg/copy"
+     },
+     {
+      "title": "Day 3 Worksheet: Values Card Sort and Values in Action",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1HxPg91maw8v-b8Xo4hyL9FP-yInicty3rnngKwp9YvU/copy"
+     },
+     {
+      "title": "Day 3 Guided Notes: Values, What Matters to Me",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1XLUV22LBjNJEy4f0nZOFlUVhaiXVyD8sH5y6yPlbyLQ/copy"
+     },
+     {
+      "title": "Day 4 Worksheet: Needs or Wants Sort",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/141iWfD0AHC91qUUK8qKU_ZJphD3gT-Eto7Qw5AGvlY4/copy"
+     },
+     {
+      "title": "Day 4 Guided Notes: Needs and Wants",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1KcbRnXj65fJcKevZEHNfel-OKidLQ_i6hYgGjPOEmes/copy"
+     },
+     {
+      "title": "Day 5 Guided Notes: Making Decisions on Purpose",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/11GKdd8rx4Q_dlB8GIgGoXC65Sq6UGk8wwEibTgqOXaU/copy"
+     },
+     {
+      "title": "Day 5 Worksheet: Decision Organizer and Scenario Cards",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1h-aAeBBxVSiyPpcsrDrJprOjwEYq5k5AWlieVWYlRoo/copy"
+     },
+     {
+      "title": "Day 6 Worksheet: SMART Goal Organizer",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1LFOBQ035HwazeCE-3hIvgCyC9QE-YqYmcizwhiKrIb0/copy"
+     },
+     {
+      "title": "Day 6 Guided Notes: Goals That Work, SMART Goals",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1rWWEBlLXI5-2oWCeEwkEKcfQLsKlBTEb8CxPCD9_cBw/copy"
+     },
+     {
+      "title": "Day 7 Worksheet: Strengths Inventory and Media Check",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1XiOhGjqKBI_bgwNOCweskUZBphJUjbmcjMeq6dXikQg/copy"
+     },
+     {
+      "title": "Day 7 Guided Notes: Self-Esteem and Self-Image",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1VStJUEKbPMkFYqLLvjdgBSKBn9WBaEThiYJqxiBPYnA/copy"
+     },
+     {
+      "title": "Day 8 Worksheet: Time Log and Week Plan",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/16oqtpAAdF39YYUikbXbAHC0zzzLGIR_WULgec5SYbZs/copy"
+     },
+     {
+      "title": "Day 8 Guided Notes: Managing My Time",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1C8LUbVAuPQuR8Whz7xSbRmz3zXDm8bOtsPJuOa1LkAI/copy"
+     },
+     {
+      "title": "Day 9 Worksheet: Coping Sort and Coping Plan Card",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1AYzfXMMrHFyOK5YP35gcqp-QbSrR5st5fhU1ynxdJks/copy"
+     },
+     {
+      "title": "Day 9 Guided Notes: Stress and Healthy Coping",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1ibhIOmZVnIhsE6CtASXAgCPbfMugZmCh6RhatOI-fn8/copy"
+     }
+    ]
+   }
+  ]
+ },
+ "oo": {
+  "course": "Out on Your Own",
+  "unit": "Unit 1: Launching Adulthood",
+  "groups": [
+   {
+    "name": "Teacher resources",
+    "items": [
+     {
+      "title": "Out on Your Own Syllabus",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1WVSY8Jj37xExB-9YoK_nvtogtRlPXUp9bFHTQPUnOBk/copy"
+     },
+     {
+      "title": "Out on Your Own Pacing Calendar",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1t1i-wrrXFylooaSxfzxlbFigzW7-TMAZLtsUy6wRKEA/copy"
+     },
+     {
+      "title": "Unit 1 Outline: Launching Adulthood",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1zmX9a3EthteksmGvoYDOW9ZGYxdKjf9UP4uefi-YjRk/copy"
+     },
+     {
+      "title": "Unit 1 Sub Plan: Future Me",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1GVfCDj93I6GV68yVKcb8cBXTz___S6ppJIfNpbgnRGE/copy"
+     },
+     {
+      "title": "Day 1 Teacher Guide: Welcome: What Adulthood Takes",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1k-fyjPPlLggLhzyawFlDi7mFX0EKrELolgjwqxBY8pk/copy"
+     },
+     {
+      "title": "Day 2 Teacher Guide: Adulting Self-Check",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1dvs0EUMvHX30jLEZIVVC7U_FACjak3CV2x8g4KdWLNo/copy"
+     },
+     {
+      "title": "Day 3 Teacher Guide: Paths After High School: College and Trades",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1FnXZyXwEMvTuFnZ8bGj46BYNKC1s2VKlIh5i4irpIu8/copy"
+     },
+     {
+      "title": "Day 4 Teacher Guide: Paths After High School: Military, Work and Gap Year",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1uk0-gdGLcQpbaiO3PuW5ZYZGSl_9rzwet7UH35IDyIw/copy"
+     },
+     {
+      "title": "Day 5 Teacher Guide: Choosing a Path",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1bCkgtv7DLCRMhBzBPM9pc5_oB5tiPX9obOPwww5QZ_g/copy"
+     },
+     {
+      "title": "Day 6 Teacher Guide: First-Year Goals",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1soxsCJL1OK0btCYbFWcqcL1YCdJTmws2YM-0pTmWhWg/copy"
+     },
+     {
+      "title": "Day 7 Teacher Guide: Calendars and Time Management",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1Cd3JuwIJe6PmHQ0jgrtlxIGsIJEbteeNOC-tS6ArhpU/copy"
+     },
+     {
+      "title": "Day 8 Teacher Guide: Routines and Habits",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1H6aBixtqGn7bt8T27_cYU9Ij1DRHisvu09BLU24jkZE/copy"
+     }
+    ]
+   },
+   {
+    "name": "Slides",
+    "items": [
+     {
+      "title": "Day 1 Slides: Welcome: What Adulthood Takes",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1cDsilTwojOvEQaytFbdkiNbBYWRqEcPD-PjLnoSfCJs/copy"
+     },
+     {
+      "title": "Day 2 Slides: Adulting Self-Check",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1hUxSDZlmiBkGkuXKLM57450g8xxeZ3CA7jDrooY0itU/copy"
+     },
+     {
+      "title": "Day 3 Slides: Paths After High School: College and Trades",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1MAtqmuqiHlxMhiexLtOw9J-8BCNd1in9MhCviwsKJq4/copy"
+     },
+     {
+      "title": "Day 4 Slides: Paths After High School: Military, Work and Gap Year",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1Lbia1PoYMYsxEBx333ckX2lv7kCBPjXGRkz6SBaVFC0/copy"
+     },
+     {
+      "title": "Day 5 Slides: Choosing a Path",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1ozYKhJBYZ7jOhjoQSSEYwniSOPQjaDwyP-wTDMA87bQ/copy"
+     },
+     {
+      "title": "Day 6 Slides: First-Year Goals",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/13MLZJyN5hxpXi69HuaH4IDTgH690wFSz_jAYRpjQLtc/copy"
+     },
+     {
+      "title": "Day 7 Slides: Calendars and Time Management",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1D1Fq6xYIi7w7pFHtai5sdUUmDmBVBCwmwTtR0hWSxWQ/copy"
+     },
+     {
+      "title": "Day 8 Slides: Routines and Habits",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1n14Z89FZQazfXy7Ra9bmFgpgJ27JCpDYB-BqbA50YLU/copy"
+     },
+     {
+      "title": "Day 9 Slides: Unit 1 Quiz and Reflection",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1_2YteOAQg66l29Sc2J7vPG8CpmGnszxTktvGVsE8DxI/copy"
+     },
+     {
+      "title": "Unit 1 Bell Ringers and Exit Tickets",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1Xbl40KRES-rgU6FxRTe8-1gvk32bq-NydSZT1QuDNRw/copy"
+     }
+    ]
+   },
+   {
+    "name": "Student handouts",
+    "items": [
+     {
+      "title": "Move-Out Plan Overview",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1O7HshtZALnarPEXfnJGHg1FsrD8uV9f7xrV7c37_Q-k/copy"
+     },
+     {
+      "title": "Move-Out Plan Milestone 1: My Path and First-Year Goals",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1ZMfW18_P-Z1EChzmL8axQpFYrd2ZWPfP-HPT7zToZoQ/copy"
+     },
+     {
+      "title": "Lab Safety Agreement",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1TdTKgky7jtivjJEllJvxAaL9y-THx_pPQZs0BoDSSto/copy"
+     },
+     {
+      "title": "Day 1 Worksheet: Adult Skills Brainstorm",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1WXltt8fwM8Z_Tg87SOTNH_iZhAAB-1z_Xj4AD497mgU/copy"
+     },
+     {
+      "title": "Day 1 Guided Notes: Welcome: What Adulthood Takes",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1yAnVqAonsle4ZdTSIGb6HgKfdR3UkpJsN8qKdPCsBZU/copy"
+     },
+     {
+      "title": "Day 2 Worksheet: Adulting Self-Check",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1lFtMpwYDDaopFHmMMz35jsbbE_ASX_85cmgrWCNzQmc/copy"
+     },
+     {
+      "title": "Day 2 Guided Notes: Adulting Self-Check",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1dHrqnut-6AeRarYwIAwYYLfWXPTOUW9z2a2-v5DCiI0/copy"
+     },
+     {
+      "title": "Day 3 Worksheet: Path Comparison Cards",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1C6rR2p9ARce1064DpOPieEx2sIGz294DjiSC3Pwpv94/copy"
+     },
+     {
+      "title": "Day 3 Guided Notes: Paths After High School: College and Trades",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1zLX1o0qbj6KRBfN7efLb8A7a1e4cSouBffWaQiQbaIU/copy"
+     },
+     {
+      "title": "Day 4 Worksheet: Path Stations",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1giISnTI32U7yp19MvdusRd6YwYtPe2mcX9ouSWjSVeE/copy"
+     },
+     {
+      "title": "Day 4 Guided Notes: Paths After High School: Military, Work and Gap Year",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1LL5mFhqOKj9DvE2L4yYsCtQD0NhAmjzXySERGFSTA5c/copy"
+     },
+     {
+      "title": "Day 5 Worksheet: My Path Matrix",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1omqChz5bbYJghhGOvK8hK-mP3pC-ihpT1yaxhoPFyEo/copy"
+     },
+     {
+      "title": "Day 5 Guided Notes: Choosing a Path",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1xFUWRwVFffDexpCjNGjUOLXbOHMl31ADCW5cvl0_TW0/copy"
+     },
+     {
+      "title": "Day 6 Worksheet: My First-Year Goals",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1xGWA6JmriefmeJx00QWhYkUqn9-faQXheXqCzfZOvI4/copy"
+     },
+     {
+      "title": "Day 6 Guided Notes: First-Year Goals",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1_hF2BzNQe4S8wyBdI9LS1h7SNRL9XPCQC1r14uE_H8o/copy"
+     },
+     {
+      "title": "Day 7 Worksheet: Plan Alex's Week",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1oTeQ-r25XJc8MG3qz6Opsf9yRy1lZaETDZ4feK3e8vw/copy"
+     },
+     {
+      "title": "Day 7 Guided Notes: Calendars and Time Management",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1WM6c2edNty3uvZHqfDbcNxIxfy7D96yyDvxZBtruFoI/copy"
+     },
+     {
+      "title": "Day 8 Worksheet: My Routine Plan",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1XqqQW0Eft--TFStmbmJe_FMlExnS_YIvs-aZv33rdjU/copy"
+     },
+     {
+      "title": "Day 8 Guided Notes: Routines and Habits",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1R-Uj7aRRIUvz4BK8JxYypang4D5i1myVA04DNGIAXr4/copy"
+     },
+     {
+      "title": "Day 9 Unit 1 Reflection",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1yd_jnjvZfxonXhDG_yaMVPQBViSeaMdCaKzxCjyH0T4/copy"
+     }
+    ]
+   }
+  ]
  }
 
 };
