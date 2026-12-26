@@ -18,6 +18,11 @@
   --mm:#2E7D32;          /* Money Moves tag (its course green, AA on white) */
   --hb:#7A5C2E;          /* Home Base tag (its course brown, AA on white) */
   --oo:#B5452B;          /* Out on Your Own tag (its course rust, AA on white) */
+  --ml:#00796B;          /* Market Lab tag (AA on white) */
+  --se:#6A1B9A;          /* Sports & Entertainment Marketing tag (AA on white) */
+  --hm:#C62828;          /* The Human Machine tag (AA on white) */
+  --c1:#AD1457;          /* Child Development I tag (AA on white) */
+  --c2:#4E5BA6;          /* Child Development II tag (AA on white) */
   --radius:10px;
   --shadow:0 1px 2px rgba(20,40,71,.06),0 8px 24px rgba(20,40,71,.08);
   --font:"Inter","Segoe UI",Roboto,Arial,sans-serif;
@@ -93,6 +98,11 @@ p{margin:0}
 .cicon.mm{background:var(--mm)}
 .cicon.hb{background:var(--hb)}
 .cicon.oo{background:var(--oo)}
+.cicon.ml{background:var(--ml)}
+.cicon.se{background:var(--se)}
+.cicon.hm{background:var(--hm)}
+.cicon.c1{background:var(--c1)}
+.cicon.c2{background:var(--c2)}
 .hdr-right{margin-left:auto;display:flex;align-items:center;gap:14px}
 .acct-link{font-weight:600;font-size:15.5px;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center;gap:8px;padding:8px 10px;border-radius:6px}
 .acct-link:hover{background:var(--soft);color:var(--navy)}
@@ -171,6 +181,11 @@ p{margin:0}
 .tag-mm{color:var(--mm)}
 .tag-hb{color:var(--hb)}
 .tag-oo{color:var(--oo)}
+.tag-ml{color:var(--ml)}
+.tag-se{color:var(--se)}
+.tag-hm{color:var(--hm)}
+.tag-c1{color:var(--c1)}
+.tag-c2{color:var(--c2)}
 
 /* Stats band */
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:24px;text-align:center}
