@@ -828,6 +828,880 @@ export const RESOURCES = {
     ]
    }
   ]
+ },
+ "ml": {
+  "course": "Market Lab",
+  "unit": "Unit 1: Why Invest",
+  "groups": [
+   {
+    "name": "Teacher resources",
+    "items": [
+     {
+      "title": "Market Lab Pacing Masters",
+      "kind": "sheet",
+      "url": "https://docs.google.com/spreadsheets/d/17jiF5RnhkNlBxk0iWb2p1eDIUPAzJbR9Tpl010DUZoE/copy"
+     },
+     {
+      "title": "Unit 1 Outline",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/14YdTbvQHnK6slJDP_0sQcMVsp9dfrd_NsROfB3MQjN4/copy"
+     },
+     {
+      "title": "Unit 1 Sub Plan",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1-FsPBa3qYnvN036pZtKl6QLDT6kfLi8_wM5HDQO7EXo/copy"
+     },
+     {
+      "title": "Day 01 Teacher Guide: Course Launch",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1C037mAb6HlfWilIEEIX5ut3fQI4dWeLlEwPvGn-l67g/copy"
+     },
+     {
+      "title": "Day 02 Teacher Guide: Refresher: Compound Growth and Real Returns",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1n6S4N5cs6PX4ivsqX3GimtEEYIz4zkru9iNMBJBIA6Y/copy"
+     },
+     {
+      "title": "Day 03 Teacher Guide: What Markets Do",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/164vNNQEcZQYQD8lrpagX44XZIuvKJ7UsXUK391CNDzA/copy"
+     },
+     {
+      "title": "Day 04 Teacher Guide: A Century of Markets",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1X1fZSfNsaEfmjvLdWp_tFIpW6UQMWlopL7ZIvh_ks_U/copy"
+     },
+     {
+      "title": "Day 05 Teacher Guide: Goals, Time Horizons and Risk Tolerance",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1EtxJx6WQwlybuPhgt5kes-iaI9s7FDrsnFGacp09bTM/copy"
+     },
+     {
+      "title": "Day 06 Teacher Guide: The Investor's Free Toolkit",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1ViFh6M-Pyb5eo6-thvC10k2X6Uks74PDJVYm9iAUGCE/copy"
+     },
+     {
+      "title": "Day 07 Teacher Guide: Capstone Studio: Meet Your Client",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1k_6UwStDRnGC0GMBAvo4fVgInCkB-hjOHuKIcYrge_A/copy"
+     }
+    ]
+   },
+   {
+    "name": "Slides",
+    "items": [
+     {
+      "title": "Unit 1 Bell Ringers and Exit Tickets",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1DtcpvLH4PzdpA8ebedaW91blGbt4wTj8U9Dc-QRU7zk/copy"
+     },
+     {
+      "title": "Day 01 Slides: Course Launch",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/167z6HFQOA-2A4vVboQBQmuyMSPewPVdXGwglBgzlqtY/copy"
+     },
+     {
+      "title": "Day 02 Slides: Refresher: Compound Growth and Real Returns",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1-8N7bd8-UJ51M3iZqfjWd5AW92v4pHNsCitJ2Zs-rek/copy"
+     },
+     {
+      "title": "Day 03 Slides: What Markets Do",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1Hul2dChc1cQqLAjH7wgymuAKq_R4jBbC7P2mtz8PcPU/copy"
+     },
+     {
+      "title": "Day 04 Slides: A Century of Markets",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1iyK21m4FtVvShQYO1bAjiaWASbM5pe3p9wruhtKX6bE/copy"
+     },
+     {
+      "title": "Day 05 Slides: Goals, Time Horizons and Risk Tolerance",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1Tk0FzptYWHjQYbodE5_muIItQqpLrZjCIbzvxgthROc/copy"
+     },
+     {
+      "title": "Day 06 Slides: The Investor's Free Toolkit",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/12cL86hrS4l1QGRKKDKF5lPfFRmwU8IYhX1tfWcXbSDo/copy"
+     },
+     {
+      "title": "Day 07 Slides: Capstone Studio: Meet Your Client",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1d9t_lY45TWfJc1F_RDL7-RH3z5HKrvYfTZxaxCIUhIM/copy"
+     }
+    ]
+   },
+   {
+    "name": "Student handouts",
+    "items": [
+     {
+      "title": "Day 01 Guided Notes: Course Launch",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1gWGYYkiyNsfARJF_0vA5FUMP1r1lMLJugj3-GbODs74/copy"
+     },
+     {
+      "title": "Day 02 Guided Notes: Refresher: Compound Growth and Real Returns",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/16ZtOjlNssz35uEGYbaWykDIG3OrvT904Jthm8BThiHc/copy"
+     },
+     {
+      "title": "Day 02 Worksheet: Compound and Real Return Practice",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1NdqI96I7ZSKRsVaUhiT0QGEmBvFupnf8tEajGS9H00w/copy"
+     },
+     {
+      "title": "Day 03 Guided Notes: What Markets Do",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1Fh-g3WYOzwoC8haSguNuVJh25iVvcc6seAGQ4KgJpKw/copy"
+     },
+     {
+      "title": "Day 03 Worksheet: Follow the Money Card Sort",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/13s_Mwra6pNJ3YYV6yaFihrzLuuzpGsCS6Vx1vIF7rH0/copy"
+     },
+     {
+      "title": "Day 04 Guided Notes: A Century of Markets",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1hLzwFBzABtCcCeufsvDJaSx0_bNES4oOZDDdeK6AFcI/copy"
+     },
+     {
+      "title": "Day 04 Market History Cards",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1anyAarohFw09FZbxwsSwHCPhh45rm5rmnD2rMcLC_WM/copy"
+     },
+     {
+      "title": "Day 05 Guided Notes: Goals, Time Horizons and Risk Tolerance",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1Uc4PQ3guqhqNmHbhPMXf-S5Hn0WWs3hA325Tc9iXdLE/copy"
+     },
+     {
+      "title": "Day 05 Worksheet: Risk Profile Practice",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1csS4SNLLh6MiyoRhYpbmUItbRYOVMx56gCfAulXxIP0/copy"
+     },
+     {
+      "title": "Day 06 Guided Notes: The Investor's Free Toolkit",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1XBWVYO6AwVszxmh1VCizDXBBASBE_JgusEUZPyeGDbA/copy"
+     },
+     {
+      "title": "Day 06 Worksheet: Toolkit Hunt",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1ZQ9MhhCJoMPJav2g1MHvhqVabPAVZDBZTUUKUzP6WZ4/copy"
+     },
+     {
+      "title": "Day 07 Client Draw Cards",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1JeTn6ZDRgTUPRqpr1nB5ucsia0lN2Bh1zbiUjJFHbB8/copy"
+     },
+     {
+      "title": "Day 07 M1 Client Profile",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1hNCauSS3WgbaY3ZH2Rand0Ol2yz9-VCRzqEJMDina5U/copy"
+     }
+    ]
+   }
+  ]
+ },
+ "se": {
+  "course": "Sports & Entertainment Marketing",
+  "unit": "Unit 1: Welcome to the Front Office",
+  "groups": [
+   {
+    "name": "Teacher resources",
+    "items": [
+     {
+      "title": "Edcomplish - Sports & Entertainment Marketing - Course Syllabus",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1GDqQydjehF3CrK5wiS_LALXF78w6Wa50EDpcqEHwpO8/copy"
+     },
+     {
+      "title": "Edcomplish - Sports & Entertainment Marketing - Pacing Calendar",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1PoOwYW83wUB_8ZItBv38QMIM6MojIjwCcXsWp_5iMUs/copy"
+     },
+     {
+      "title": "Unit 1 Outline: Welcome to the Front Office",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1n6BM4Bsk0ODslofZwtBoq8rm02A-K6_oqD6ja1iNF0M/copy"
+     },
+     {
+      "title": "Unit 1 Sub Plan",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/19E_yzZn0AMBTikHqv8n1L-cZPF3VtOGK10liMvIsp5o/copy"
+     },
+     {
+      "title": "Day 01 Teacher Guide: Course Launch: You're Hired",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1N-OEwHDaK6T_Lxp8Y0gPXNzTlJUc7gJvV0IljDdou1g/copy"
+     },
+     {
+      "title": "Day 02 Teacher Guide: What Marketing Is: The Marketing Concept",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1vO6Lz6mUSV6gWjswLSatgId1qZtUrleSbnTCNhhuCs8/copy"
+     },
+     {
+      "title": "Day 03 Teacher Guide: The 4 Ps at the Ballpark",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1pccyI5SsXVxEDKq0NTOhcT6G5pVU1Oa8YE90NVTatp4/copy"
+     },
+     {
+      "title": "Day 04 Teacher Guide: The Functions of Marketing",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1YR3MWeAMO_pTZsP45MAwET67A2IIct4vx4zfTLhKk1Q/copy"
+     },
+     {
+      "title": "Day 05 Teacher Guide: The Sports Business: Segments and Revenue",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1879ss-vvcQjg1UOVCAZFxDDcrzofg7_PEo15_fz-QOc/copy"
+     },
+     {
+      "title": "Day 06 Teacher Guide: Sports Products Are Different",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1ULFws8OjaXodKUAwOdZ3WtKspdGwYPqdDzT0JrJM3Yw/copy"
+     },
+     {
+      "title": "Day 07 Teacher Guide: Careers in the Front Office + Project Launch",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1zLHDisHWdwo6c0JRFSlSyXXx-O4tZ_Uruy1Qz9YO1is/copy"
+     }
+    ]
+   },
+   {
+    "name": "Slides",
+    "items": [
+     {
+      "title": "Unit 1 Bell Ringers and Exit Tickets",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/10TdWFoQgX1AVGesPxMZntvEtlgnnNRi9VDbwCQpJzLs/copy"
+     },
+     {
+      "title": "Day 01 Slides: Course Launch: You're Hired",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1k6fUvyFyHqDIV9XdlgbtFfq2jx59HDdNJFAgZSykjCA/copy"
+     },
+     {
+      "title": "Day 02 Slides: What Marketing Is: The Marketing Concept",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1b-U4RPyJnkIIbxY-_2Li4hBVDX86NqoHWAtH8ThwbaM/copy"
+     },
+     {
+      "title": "Day 03 Slides: The 4 Ps at the Ballpark",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1n9GB6N1uqDs8mssjfnshZioyltWSvU68vq9WOTWlPSw/copy"
+     },
+     {
+      "title": "Day 04 Slides: The Functions of Marketing",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1dRsEOgM0h2QeefQREH1NgtTmbdYjVPkSBUU60TjNRVc/copy"
+     },
+     {
+      "title": "Day 05 Slides: The Sports Business: Segments and Revenue",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1cK6GFpUVfcWk7N62kD_WkxzQTPyqzLDEe_lBAetArw4/copy"
+     },
+     {
+      "title": "Day 06 Slides: Sports Products Are Different",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1QhOY8qcsjY6t-jvwhv4JM7lNruKEbcCPSSS5Gq0s9h4/copy"
+     },
+     {
+      "title": "Day 07 Slides: Careers in the Front Office + Project Launch",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1bbg75y4fZHSSDRpFex6MDRRaFJHDcVQPSfMRDBp3PrY/copy"
+     }
+    ]
+   },
+   {
+    "name": "Student handouts",
+    "items": [
+     {
+      "title": "Day 01 Guided Notes: Course Launch: You're Hired",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/15a1qlf8IFLi6eiaR7XdGo1E1mESRLdDBrKCdv-nVsSw/copy"
+     },
+     {
+      "title": "Day 01 Worksheet: Front Office Job Card and Course Survey",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1K8CgRTHDEd6iUvviSbi9wly1LsKyeWvxwuammPxy04s/copy"
+     },
+     {
+      "title": "Day 02 Guided Notes: What Marketing Is: The Marketing Concept",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1xtLFQbBj42IrD9-ZVQSshIWZNNqlxE-xoSetehUYrpQ/copy"
+     },
+     {
+      "title": "Day 02 Worksheet: Marketing or Not? Card Sort",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1SyZpQgdbCcseWDU4e0MduLAphsThi1P9ZnYYCQxZTe8/copy"
+     },
+     {
+      "title": "Day 03 Guided Notes: The 4 Ps at the Ballpark",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1gDsmt2WERETe2DeKRyp84G9km2hPEHPTMCDLs5DRrj4/copy"
+     },
+     {
+      "title": "Day 03 Worksheet: 4 Ps Game-Day Map",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1NZXQNl21kfIMibdwXHFdJXinfjsfsqBHl8shH8nIxfc/copy"
+     },
+     {
+      "title": "Day 04 Guided Notes: The Functions of Marketing",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1lRb963sOF6Ob05pBffLqgwxmQxCZ3dxsMStTd7J22wk/copy"
+     },
+     {
+      "title": "Day 04 Worksheet: Function Match-Up",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1qn7mfBk9sh7rJQQ9ocYXjOqMM56KfkdeYVv-RqoYI6I/copy"
+     },
+     {
+      "title": "Day 05 Guided Notes: The Sports Business: Segments and Revenue",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1FqAyJ0VmqLAtHznceOEBIuqj1HxjGFBOMX8mkSRrK9U/copy"
+     },
+     {
+      "title": "Day 05 Worksheet: Follow the Money Chart",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1M6JUI5FzBDNwItEOFSls9ALthCPzrXxds27veoiiObE/copy"
+     },
+     {
+      "title": "Day 06 Guided Notes: Sports Products Are Different",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1th0IrSuavUKuCs5maN1cc2e4CkYS1BcwzX66jgG_9HE/copy"
+     },
+     {
+      "title": "Day 06 Worksheet: Product vs. Experience T-Chart",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/14dmX3NY4gz0cgbgNnLOdOKTpEtGUs12AG_0GjLWqp6g/copy"
+     },
+     {
+      "title": "Day 07 Guided Notes: Careers in the Front Office + Project Launch",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1ZGYyl6KHbdxj3cEQphVl2lYqliOgfPLKeLNHSW07mg4/copy"
+     },
+     {
+      "title": "Day 07 Project Launch Sheet",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/10qNhtRBoUcdq73_-bwp_pJGb7Yub3tKv7yqOqI8Qff0/copy"
+     },
+     {
+      "title": "Day 07 Team Contract",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1U9kbYuxzphBIF74Js-eHRt8VLof0gO8WKVUsM0H4dXA/copy"
+     }
+    ]
+   }
+  ]
+ },
+ "hm": {
+  "course": "The Human Machine",
+  "unit": "Unit 1: Foundations of the Body",
+  "groups": [
+   {
+    "name": "Teacher resources",
+    "items": [
+     {
+      "title": "The Human Machine Syllabus",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1VCAIR9WYKCKgVTrpsCYnocQsbYru-eCyxhtIrZEsBOM/copy"
+     },
+     {
+      "title": "The Human Machine Pacing Calendar",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/157KqMrTwmIk-CZVL4Ex3Wu-auTuPoyrAQOZsTQYd5zs/copy"
+     },
+     {
+      "title": "Unit 1 Outline: Foundations of the Body",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1RxFINbGdRAku5_vFJdBspXqcMxmnHsPezjjz3fq1qNA/copy"
+     },
+     {
+      "title": "Unit 1 Sub Plan: Body Systems Teamwork",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1oPZ9Gq7O7D19HBGlETMH_u8j2Y969YNU992ZShmwWTQ/copy"
+     },
+     {
+      "title": "Day 1 Teacher Guide: Welcome: Your Body as a Machine",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1jwjc1vtF9XlReizkZzWg2ho5R3a3mnfCVCY6h6nhTTQ/copy"
+     },
+     {
+      "title": "Day 2 Teacher Guide: Anatomical Position and Directional Terms",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/15HwZzOaY3oysCLzc-DpWhvlr8nhox_chOM9i0fWwwZA/copy"
+     },
+     {
+      "title": "Day 3 Teacher Guide: Body Planes, Sections and Cavities",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1w5T5swGlEP7zgi9iJX_iA1gbdVArF6z_b98U2IqzzYE/copy"
+     },
+     {
+      "title": "Day 4 Teacher Guide: Lab: Body Map of Planes, Cavities and Regions",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1TEOdF12Q0-_UEvOQ7pj9LbgadxPh5tayAqlqxDnZVzU/copy"
+     },
+     {
+      "title": "Day 5 Teacher Guide: Levels of Organization: Atoms to Organism",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1C5Xqtt-JgiqF1JXVBc5mrhzoCQxYYO0Ayv7pQJqgr_w/copy"
+     },
+     {
+      "title": "Day 6 Teacher Guide: Homeostasis and Feedback Loops",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1ELuHnQhrdCife-BwEYycK2uimROMhRM3ZxcAX9T8hso/copy"
+     }
+    ]
+   },
+   {
+    "name": "Slides",
+    "items": [
+     {
+      "title": "Unit 1 Bell Ringers and Exit Tickets",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1a3UEzcOzhxiGmjalMLfxD1msxrIYvmElDDkDgYMfGR4/copy"
+     },
+     {
+      "title": "Day 1 Slides: Welcome: Your Body as a Machine",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1L7PEHr-7ccWMiMl4scy3GGdZMcC3dW3FS1YeVDZvqrw/copy"
+     },
+     {
+      "title": "Day 2 Slides: Anatomical Position and Directional Terms",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1bXug81upLxfJQRIzugx92O_UNU5y_76HB2CSLW7o5WM/copy"
+     },
+     {
+      "title": "Day 3 Slides: Body Planes, Sections and Cavities",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1K6cJeo2qBb5uxWHK6NV1hYDJ9Y_rA-fBhAR57kvW1TU/copy"
+     },
+     {
+      "title": "Day 4 Slides: Lab: Body Map of Planes, Cavities and Regions",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1c1f-76IVcyVhCjKiDNDRlaYvSlx1n7UmjrWXzIDUqYA/copy"
+     },
+     {
+      "title": "Day 5 Slides: Levels of Organization: Atoms to Organism",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1bweu8Av8Qy-H3FH-06tfrMOLALp8GCWIoYbkZfmHYFk/copy"
+     },
+     {
+      "title": "Day 6 Slides: Homeostasis and Feedback Loops",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1w8yEAC-G2KWQ5-0rY31Tm5pICf3fgy7IMD-jbp5iJHg/copy"
+     }
+    ]
+   },
+   {
+    "name": "Student handouts",
+    "items": [
+     {
+      "title": "Unit 1 Media List: Videos and Image Credits",
+      "kind": "sheet",
+      "url": "https://docs.google.com/spreadsheets/d/1TPjtD2Gu_uW37qujdjJE4VWDCehBXCwpuG-uMmBOCJ4/copy"
+     },
+     {
+      "title": "Day 1 Guided Notes: Welcome: Your Body as a Machine",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/14gjlnSiWTOuZyE73ocC2LRdYcGeBVNBH_ddDsPkD7Ro/copy"
+     },
+     {
+      "title": "Day 1 Worksheet: Welcome: Your Body as a Machine",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1bXPBmIyrPK7YFim7-7AE4yrLLQdcRdAx3tR8UDasYOw/copy"
+     },
+     {
+      "title": "Lab Safety Contract: Anatomy & Physiology",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1L3HhB4_zA3XuHspQ5MLKOceEc9IPodbmRxWIvU7pTOc/copy"
+     },
+     {
+      "title": "Lab Safety Contract: The Human Machine",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1soYCR_h5uhnIvCpn9HopWPHfzx6U4hev6uGv_ObUlKc/copy"
+     },
+     {
+      "title": "Day 2 Guided Notes: Anatomical Position and Directional Terms",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1XcDgqHzN6tooFMEeq7nV0652Sip8GuFC7umAulxydL0/copy"
+     },
+     {
+      "title": "Day 2 Worksheet: Anatomical Position and Directional Terms",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1v8w7dVbRySuPl0zRZloF3kCRT6Y1y7fhr8QIdBjp4P8/copy"
+     },
+     {
+      "title": "Day 3 Guided Notes: Body Planes, Sections and Cavities",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1AgTV3ziyoH7CNV3bxYk_a3zMfJAenPf6o5cpbDAccHo/copy"
+     },
+     {
+      "title": "Day 3 Worksheet: Body Planes, Sections and Cavities",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1IOTAbF14EbVIApaVOszBGw1G2FqxAGMTe266JXzq4cA/copy"
+     },
+     {
+      "title": "Day 4 Guided Notes: Lab: Body Map of Planes, Cavities and Regions",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1ClyCh78MjyVBc3GkKrHFdJT5TsxY7mqcKSmKXpRfSqA/copy"
+     },
+     {
+      "title": "Day 4 Lab Sheet: Lab: Body Map of Planes, Cavities and Regions",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1nJsjWNTfPGr2A0uPVg89qkpEm9X02kWNlnM4UtjUtJ8/copy"
+     },
+     {
+      "title": "Day 5 Guided Notes: Levels of Organization: Atoms to Organism",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1kz1Pc4zkYP4p6zYFwYUcKs1Fbkdz3m07wbnH3_zvB_k/copy"
+     },
+     {
+      "title": "Day 5 Organ Systems Reference: Levels of Organization",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1uxdeYB2T2S2TIx9392JNoGGUn0v6heehjhFFoS1ATTA/copy"
+     },
+     {
+      "title": "Day 5 Worksheet: Levels of Organization: Atoms to Organism",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1FIluobd5IYyJSj1VMPeqsLuZ8KNS52KYWCk4DrqyhhY/copy"
+     },
+     {
+      "title": "Day 6 Guided Notes: Homeostasis and Feedback Loops",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1g92QwjbwJCkM2Xq9UEvvEwWkXLx_ucpjx1HfSByRuUc/copy"
+     },
+     {
+      "title": "Day 6 Worksheet: Homeostasis and Feedback Loops",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1IcIhY7CWTWxjdmksfwwIVr3bP5X58HjwW8TkFGbXU9E/copy"
+     }
+    ]
+   }
+  ]
+ },
+ "c1": {
+  "course": "Child Development I",
+  "unit": "Unit 1: Foundations of Child Development",
+  "groups": [
+   {
+    "name": "Teacher resources",
+    "items": [
+     {
+      "title": "Course Syllabus",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1jg4g-cAoKKUirgCoZPvXLYmblPlml7Ku5RTmch46vHU/copy"
+     },
+     {
+      "title": "Semester Pacing Guide",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/12s98vPPbprD6v01dUQwkjAnUdeBmOM6a3b2l-ImKQZk/copy"
+     },
+     {
+      "title": "Trimester Pacing Guide",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1SeG98I_9bVlFp1eKYudXp9D69NnbSrJTkN__tVHi3Rw/copy"
+     },
+     {
+      "title": "Block Pacing Guide",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1Q6q7RsCHVP2Qww2n9XNOxqYjTilPrz0_HlhjHge4cHQ/copy"
+     },
+     {
+      "title": "Quarter (Early Years Essentials) Pacing Guide",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1REdEcfDmT25nXpHNBmIZjTm1m5UDbUKeWRyILndXPF4/copy"
+     },
+     {
+      "title": "Unit 1 Outline",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1F_xHJTHzGlGv2nWhF35SmX8idiMJn1ZxhbagBg8fQkU/copy"
+     },
+     {
+      "title": "Unit 1 Sub Plan",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1PJ2IxUO2JRFGqh2oXJRL9ap02idf-f2qHBoTVdpJvV0/copy"
+     },
+     {
+      "title": "Day 01 Teacher Guide: Welcome to the Early Years",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/17sGV51NHhtvzgsBUsZdH_VnxKVFK0UXxUj-YYc4Vgjg/copy"
+     },
+     {
+      "title": "Day 02 Teacher Guide: The Four Areas and How Development Works",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1r8ol7H6sb8RHnUB45mXVCuU6fFckVx-L9ZPLdBQmMG0/copy"
+     },
+     {
+      "title": "Day 03 Teacher Guide: Nature and Nurture",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1hNdoOT1KANjKAKq6qVvsqXcORUlXgaahRsiHWX5G20M/copy"
+     },
+     {
+      "title": "Day 04 Teacher Guide: Building a Young Brain",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1KBTz__UUcfARdSXDeJ9lPMCHKKCuFQF-81nta2sjPgo/copy"
+     },
+     {
+      "title": "Day 05 Teacher Guide: The Big Thinkers of Child Development",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1YR_AztHwc0LZcKd3_hI0NPGcDN2W9rnAafM3ByttVsE/copy"
+     },
+     {
+      "title": "Day 06 Teacher Guide: Observing Children Like a Scientist",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1wWQrsAtHHoJrIZGww6R3JSaqiQUPP2NLSmBKsEXCw3c/copy"
+     },
+     {
+      "title": "Day 07 Teacher Guide: Lab 1: Observation Practice",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1TtRWmdWy0_elu72nuNjlWWQb_SpSVegv1MtTDPfF4Z8/copy"
+     }
+    ]
+   },
+   {
+    "name": "Slides",
+    "items": [
+     {
+      "title": "Unit 1 Bell Ringers and Exit Tickets",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1FbuM6elfIbz9-6rO4ZfJ18zRnSrgtoe4xzJy3vmPZag/copy"
+     },
+     {
+      "title": "Day 01 Slides: Welcome to the Early Years",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1-MjD0-ApQM5OJ5nqrPB9UrCei-4bjy8LjEGa5qYap8w/copy"
+     },
+     {
+      "title": "Day 02 Slides: The Four Areas and How Development Works",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1J0YwtNKwniJCSOtQvcI_tw8KzRthnAaap-BEwCX4zUo/copy"
+     },
+     {
+      "title": "Day 03 Slides: Nature and Nurture",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/13A4i0r-VvDtY6V7Hlpf6zy_3lynzMgfTMlLu281V82E/copy"
+     },
+     {
+      "title": "Day 04 Slides: Building a Young Brain",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/143Xt4B1EComn04xJhW4HRq1jkHS_n2T8UUeKSOj6bHE/copy"
+     },
+     {
+      "title": "Day 05 Slides: The Big Thinkers of Child Development",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1a0lGEdUijhhZzzAp1DDGKA9sSLzjBwhlafIhpqbp1sw/copy"
+     },
+     {
+      "title": "Day 06 Slides: Observing Children Like a Scientist",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/19ueOHxzOmHKr3-EZTnVQLhzqXmw8qBF6NdYtOxNDJoM/copy"
+     },
+     {
+      "title": "Day 07 Slides: Lab 1: Observation Practice",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1Ewvo2D4PKxCQAwN7Y6-zdN6dTHmIOd_ZiooGrKO2Rdk/copy"
+     }
+    ]
+   },
+   {
+    "name": "Student handouts",
+    "items": [
+     {
+      "title": "Observation Permission Form",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/10_aQg0TxOEIJNLXhjf5xOZ_gmGQGr3AEVBR6dU6erxo/copy"
+     },
+     {
+      "title": "Day 01 Guided Notes: Welcome to the Early Years",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1iFtGQMAVIi5f4rEOPAzClta1WSPbasOgfkaHCX-45YQ/copy"
+     },
+     {
+      "title": "Day 02 Guided Notes: The Four Areas and How Development Works",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1UkohQCGbSJs33CHHUepcu310RDoAJn3KacSINkv8myI/copy"
+     },
+     {
+      "title": "Day 03 Guided Notes: Nature and Nurture",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1P6KC5eGBkP4xha19KAqw8gDXrgI1PDWm40aMf3diAEw/copy"
+     },
+     {
+      "title": "Day 04 Guided Notes: Building a Young Brain",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1l3v6sOoQaELk2TXxTqtg9Y-pXpL_bzTc3umSKG75Ni0/copy"
+     },
+     {
+      "title": "Day 05 Guided Notes: The Big Thinkers of Child Development",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1DqWaC9Ji1YmfyftXi00zdAKbhiQrYA1Tr06BrIsHYyw/copy"
+     },
+     {
+      "title": "Day 06 Guided Notes: Observing Children Like a Scientist",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1KA8gbt0AgcyBrigEpj7HBUYjFdTpHJDwtPm2uC5DVhE/copy"
+     },
+     {
+      "title": "Day 07 Lab 1 Sheet: Observation Practice",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/170p3IyD7wQSpklrWcr0E_K5uHsET38IkE8EveDGCVEQ/copy"
+     }
+    ]
+   }
+  ]
+ },
+ "c2": {
+  "course": "Child Development II",
+  "unit": "Unit 1: Foundations for the Growing Years",
+  "groups": [
+   {
+    "name": "Teacher resources",
+    "items": [
+     {
+      "title": "Course Syllabus",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/11AuZOyexjRyEgJFoJp1ho9ZQvrnUwC-qEVHEMA_kTRU/copy"
+     },
+     {
+      "title": "Course Overview and Teacher Welcome",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/16laiWiHjcEu8BuYNxcFZsfzG-ABLlK00kJqQCzN5tpc/copy"
+     },
+     {
+      "title": "Semester Pacing Guide",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1U9OjYDa4eMlxK7EDY_RFnTxFr2zc5aB2QFJxKdUL6sI/copy"
+     },
+     {
+      "title": "Trimester Pacing Guide",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1y2LKDB29H138eYITjmtXXsyhgYhqXobLN3ubCNprDmU/copy"
+     },
+     {
+      "title": "Block Pacing Guide",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/11k13aZ3CQsyAImkAfWYBvY_sfr4qgHMP3S2E8jqHghc/copy"
+     },
+     {
+      "title": "Two Quarters Pacing Guide",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1O-0Pn8-TNBq-NxMJaFcgN3XG2YNFKdohNerw4ecaJG0/copy"
+     },
+     {
+      "title": "Quarter (Growing Years Essentials) Pacing Guide",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1a4zRT-jvtZ2pcUR0MZSwmUhJOvpKxn8AhIpAhrPMD9M/copy"
+     },
+     {
+      "title": "Unit 1 Outline",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1h6Kpcv0sIW0ygG8bDRNPKxbxy31O-WM6CCxc3TIJWw0/copy"
+     },
+     {
+      "title": "Unit 1 Sub Plan",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1ID9vX8CenE26GXDu3jbDEKGDcoz5iQcFI5ZncsVPUSE/copy"
+     },
+     {
+      "title": "Day 01 Teacher Guide: Welcome to the Growing Years",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/10PmWhKMglTc0lUyIpi0smrO2z3vzevd9TGN6VnAZxh0/copy"
+     },
+     {
+      "title": "Day 02 Teacher Guide: How Development Works",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1wNeEPeXwdoQzUgEvXDrXZ3Z5jN4i8w5IWPP2cNHYQPQ/copy"
+     },
+     {
+      "title": "Day 03 Teacher Guide: The Big Thinkers for Ages 6 to 25",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1urxxKjUeUgQmdgKqp7ZUIS2cMFRWGnk5RPp0VJjxGt0/copy"
+     },
+     {
+      "title": "Day 04 Teacher Guide: Observing School-Age Children and Teens",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1qKHLaN0m-3CL0TjyeqzB_xfHl_ftzWahwIkU0GhpUTI/copy"
+     },
+     {
+      "title": "Day 05 Teacher Guide: Lab 1: Observation Practice with Recorded Video",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1rIzbFxBV7v4rI_tlVn3xv4B8PQeQ628tuFnLRgPOQ50/copy"
+     }
+    ]
+   },
+   {
+    "name": "Slides",
+    "items": [
+     {
+      "title": "Unit 1 Bell Ringers and Exit Tickets",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1sc05MTKmNYcszNCF-HaQ9-fyegdII42aj6UOG9XEYxo/copy"
+     },
+     {
+      "title": "Day 01 Slides: Welcome to the Growing Years",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1GU8CWznWrpSkOQBf9lP7HVF7QDuyhis3lMkdc29_Sxs/copy"
+     },
+     {
+      "title": "Day 02 Slides: How Development Works",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1onj6r7FoshY_2bOnLX-ZSK1kV8pdF2tU3bjswl964Vs/copy"
+     },
+     {
+      "title": "Day 03 Slides: The Big Thinkers for Ages 6 to 25",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1atpB_OlIBvWXPcWqJ-8BVpwOaSen1ZiO-D7SDBJW-oM/copy"
+     },
+     {
+      "title": "Day 04 Slides: Observing School-Age Children and Teens",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1LauZOkDzXXrBfP9CR9JYp_5qucvuPqlXxZ9ii-Ct96A/copy"
+     },
+     {
+      "title": "Day 05 Slides: Lab 1: Observation Practice with Recorded Video",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/14meFZUE_ajgr8fJf_B54RIQ6ebyu_R08N6rMC4oqfyI/copy"
+     }
+    ]
+   },
+   {
+    "name": "Student handouts",
+    "items": [
+     {
+      "title": "Observation Permission Form",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1uyg0s1sscx78m_KfWo0nmbeZvzLkVZooA6CmNgES9CU/copy"
+     },
+     {
+      "title": "Day 01 Guided Notes: Welcome to the Growing Years",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1SbbNVxSdFBcDNSaop9aNqZ_uH-K7bDxxSs18EqGS4rY/copy"
+     },
+     {
+      "title": "Day 02 Guided Notes: How Development Works",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1yyDXKFHslyIvoKVUU1uPzUoDr5jsQdjdllLJoaLQksY/copy"
+     },
+     {
+      "title": "Day 03 Guided Notes: The Big Thinkers for Ages 6 to 25",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1GGuFcPz9dP9yrOYj-byPNe1fhSbqwX54GHUSMKWTEk0/copy"
+     },
+     {
+      "title": "Day 04 Guided Notes: Observing School-Age Children and Teens",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1TfEQZPOj7zkpVBruhJhNw8aRxhhBubeWdYAS-jI8_cU/copy"
+     },
+     {
+      "title": "Day 05 Lab 1 Sheet: Observation Practice with Recorded Video",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1iODPTa4pr2uwkoXEdEfD-O6zsz4kalO6TCOIDxSVKKk/copy"
+     }
+    ]
+   }
+  ]
  }
-
 };
