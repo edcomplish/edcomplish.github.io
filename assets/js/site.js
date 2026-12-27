@@ -29,7 +29,7 @@ function unlockPage() {
   b.position = ''; b.top = ''; b.left = ''; b.right = ''; b.width = '';
   header.style.top = ''; header.style.maxHeight = '';
   if (spacer) { spacer.remove(); spacer = null; }
-  window.scrollTo(0, lockedY);
+  window.scrollTo({ top: lockedY, left: 0, behavior: 'instant' });
 }
 function closeMenu() {
   header.classList.remove('open');
