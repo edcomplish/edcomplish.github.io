@@ -1196,6 +1196,167 @@ export const RESOURCES = {
    }
   ]
  },
+ "ac": {
+  "course": "Accounting I",
+  "unit": "Unit 1: Why Accounting",
+  "groups": [
+   {
+    "name": "Teacher resources",
+    "items": [
+     {
+      "title": "Accounting I Syllabus",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1IBPZIQbcco7FtHXqqjTAF3wJUecLtOu8JUVEg-Qwxqg/copy"
+     },
+     {
+      "title": "Accounting I Course Teacher Guide",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/16n82wLR5Sre3V8z37bTeeA_E3z_tVhUsj78AKYCgL6s/copy"
+     },
+     {
+      "title": "Accounting I Course Business Kit",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1YzA_RwJb7qXLjCKvr6zxBRmlxaZ3RgVI8CoMzLslfZU/copy"
+     },
+     {
+      "title": "Accounting I Books Templates",
+      "kind": "sheet",
+      "url": "https://docs.google.com/spreadsheets/d/1GUsV4TXL13rBrbrOWunTmz92qnzRBZDAsbIxPZS8S18/copy"
+     },
+     {
+      "title": "Unit 1 Outline",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1TiW0JKTeux7wj8fpUioWrAH6HqargzKebL0LdeoANCI/copy"
+     },
+     {
+      "title": "Unit 1 Sub Plan",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1IE4MF5vKiPyRU0Tp6-Hs0mK2lS81lMuW-ex3qQ1KoCo/copy"
+     },
+     {
+      "title": "Day 01 Teacher Guide: Course Launch",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1mFu93g3So9qLe_uxYaYBWHWKgkFXcYwuvcycwWOTF-Q/copy"
+     },
+     {
+      "title": "Day 02 Teacher Guide: Users and Business Ownership",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1T6x52TDeIBxF9XGlP_f7QgEvs-9QkjhaWjubnHwOG-o/copy"
+     },
+     {
+      "title": "Day 03 Teacher Guide: GAAP, the FASB and Ethics",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1dB5IVl_jieqHMy5cHDbiWvohr4p9s5Fh2ZjChCziIkw/copy"
+     },
+     {
+      "title": "Day 04 Teacher Guide: The Accounting Equation",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1dFKDjHbg9ogXQK6vqqvz1ijyZbKuG5aBIMOKVICmnWo/copy"
+     },
+     {
+      "title": "Day 05 Teacher Guide: Transactions and the Equation",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1CiQQl5WQ2svKJQqMGCUnoMA_WO8qkevJ3QTtpdIDNrw/copy"
+     },
+     {
+      "title": "Day 06 Teacher Guide: What Changes Owner's Equity",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/16fnkZynxoSzv04Lbjv_r2K4o9H0ZS5xmexRLyrBwyqQ/copy"
+     },
+     {
+      "title": "Day 07 Teacher Guide: Studio: Meet Your Business (M1)",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1gnpO8JZ_De6AMdGYWWYHJ_etPTnJf3y66ESImXOvqCM/copy"
+     }
+    ]
+   },
+   {
+    "name": "Slides",
+    "items": [
+     {
+      "title": "Unit 1 Bell Ringers and Exit Tickets",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1ldo8IQxG398L265JtQQRuG_V8aD3uZr0b3uqhH-5VKU/copy"
+     },
+     {
+      "title": "Day 01 Slides: Course Launch",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1NXIAz-aQbHTYxMNAU-6MJDLnHjN7AmiCpvglJ-uM8j4/copy"
+     },
+     {
+      "title": "Day 02 Slides: Users and Business Ownership",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1bX6rQXt88tJqAcqyrxK2Bad_QH4D9acq3dNS5Dct4Y0/copy"
+     },
+     {
+      "title": "Day 03 Slides: GAAP, the FASB and Ethics",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1kztvF78UAFV7wnaculaTJv758q_IRe3vRUsaC7tkI3A/copy"
+     },
+     {
+      "title": "Day 04 Slides: The Accounting Equation",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1k31DQ1wRXtpyg-BH6xG13fiJ6ldpH2JB_X5eETU2XiY/copy"
+     },
+     {
+      "title": "Day 05 Slides: Transactions and the Equation",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1AbVy9iMPOtgoRgvskgbn83tfdnQywen37mkFGbuyG9o/copy"
+     },
+     {
+      "title": "Day 06 Slides: What Changes Owner's Equity",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1sg95cL9Ii8eRJz4GgenvqmmIPtPwQSQP8bg2KlzQqB0/copy"
+     },
+     {
+      "title": "Day 07 Slides: Studio: Meet Your Business (M1)",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1ReVkp_5eFnbOwZkdUS18W-3mRJGXel-G-PD8qJeeQVI/copy"
+     }
+    ]
+   },
+   {
+    "name": "Student handouts",
+    "items": [
+     {
+      "title": "Day 01 Guided Notes: Course Launch",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1GhNnrqFPAU9huVkHKR1Ke2sovnIWLEUOGvcauSPbaN8/copy"
+     },
+     {
+      "title": "Day 02 Guided Notes: Users and Business Ownership",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/18pfSaAGdsMOxycr86D1zvodNmQsmrWlBZjwjM5zdA7o/copy"
+     },
+     {
+      "title": "Day 03 Guided Notes: GAAP, the FASB and Ethics",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1jVO23PGTrZ_mojzRI3Q0RAr_hg5k8SAzgW1N7cp4sFw/copy"
+     },
+     {
+      "title": "Day 04 Guided Notes: The Accounting Equation",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1cMEDCIPsJscsXIkVFF3ZILxn1zn8yp1OjJElnmazbz0/copy"
+     },
+     {
+      "title": "Day 05 Guided Notes: Transactions and the Equation",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1RNk0rCiT5ZEOYcbQrvd6Qf4NLCbOREfJniEkWKkvqhU/copy"
+     },
+     {
+      "title": "Day 06 Guided Notes: What Changes Owner's Equity",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1fWFNF3jGdK9AtaNsQe4IAbbA3bI_LCuzkusKaAkF0qg/copy"
+     },
+     {
+      "title": "Day 07 Milestone Packet: Studio: Meet Your Business (M1)",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1MgyjS9XmSsaJFAeZ3-ezznWd_7d4pjfl57_GpNek4UE/copy"
+     }
+    ]
+   }
+  ]
+ },
  "hm": {
   "course": "The Human Machine",
   "unit": "Unit 1: Foundations of the Body",
