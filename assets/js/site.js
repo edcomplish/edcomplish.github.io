@@ -7,8 +7,18 @@ if (menuBtn) {
   menuBtn.addEventListener('click', () => {
     const open = header.classList.toggle('open');
     menuBtn.setAttribute('aria-expanded', String(open));
+    document.documentElement.classList.toggle('menu-open', open);
   });
 }
+// Close the phone menu when one of its links is tapped, so the page can scroll again.
+document.querySelectorAll('.site-header .mainnav a, .site-header .hdr-right a').forEach((a) => {
+  a.addEventListener('click', () => {
+    if (!header.classList.contains('open')) return;
+    header.classList.remove('open');
+    if (menuBtn) menuBtn.setAttribute('aria-expanded', 'false');
+    document.documentElement.classList.remove('menu-open');
+  });
+});
 document.querySelectorAll('.dd').forEach((dd) => {
   const btn = dd.querySelector('button');
   btn.addEventListener('click', (e) => {
