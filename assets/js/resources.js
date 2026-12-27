@@ -1357,6 +1357,197 @@ export const RESOURCES = {
    }
   ]
  },
+ "mt": {
+  "course": "Medical Terminology",
+  "unit": "Unit 1: Foundations of Medical Language",
+  "groups": [
+   {
+    "name": "Teacher resources",
+    "items": [
+     {
+      "title": "Medical Terminology Syllabus",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1q2RY68Oqv0cUVap82tcjBDGT0XJEpDCKXFHQaYUnlBk/copy"
+     },
+     {
+      "title": "Medical Terminology Pacing Guide",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1pj8H6f8BVJE4XUFeoLQehzEOR-MVuXxI_Wp9b6npoHk/copy"
+     },
+     {
+      "title": "Medical Terminology Standards Map",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1AOh4C1Ktls8rLS6lk5quqLQpeFX0ps5dt9BckrQc8Yo/copy"
+     },
+     {
+      "title": "Day 1 Teacher Guide: Why Medical Language Matters",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1ZrIfYokOh44GDkHAOkYTVaqtvPONRFV0qOAKy9Et8xQ/copy"
+     },
+     {
+      "title": "Day 2 Teacher Guide: Word Roots and Combining Forms",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/123V5XEboPVDokred6EMN3_hwDgbjwprpAfNlSRbUZDc/copy"
+     },
+     {
+      "title": "Day 3 Teacher Guide: Prefixes",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1rVqP_0J3iu8oGQkdLUmI63-977rPiIRa1e17CbtFIbA/copy"
+     },
+     {
+      "title": "Day 4 Teacher Guide: Diagnostic and Symptom Suffixes",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1nUYSXG3SIizvyTnJNEQUfnluIy-5ws0JHtt4_1JUUgA/copy"
+     },
+     {
+      "title": "Day 5 Teacher Guide: Surgical and Procedure Suffixes",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1sGv5COQvJHbsS__u5S_Hm76LaEeHzCii_E7H2aEpb4k/copy"
+     },
+     {
+      "title": "Day 6 Teacher Guide: Pronunciation, Spelling and Plurals",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1EXSP2nT5KIP_1bxnjkk0I7G_z29dSSoO5jzzgiLovxs/copy"
+     },
+     {
+      "title": "Day 7 Teacher Guide: Abbreviations and the Do Not Use List",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1GIXioF88EZpQb0OY_RBIYIo-lSMTo1oL4hYwrW7gVz0/copy"
+     },
+     {
+      "title": "Day 8 Teacher Guide: Directional Terms, Planes, Cavities and Quadrants",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1kTjnMw-43E3XGEiD_bozKSI0OIEnmghxdVBUvtsFtEw/copy"
+     },
+     {
+      "title": "Day 9 Teacher Guide: Chart Lab: Build-a-Word Lab",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1eKvpmawHaAlNkKivqy6q4MJTS5ybyGGBEQKGUGhyKGE/copy"
+     },
+     {
+      "title": "Day 10 Teacher Guide: Chart Lab: Decode an Admission Note",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1WuUnAqcDfJAY-naGpg2LpWsp1EsRBQ6Hw3elSY8QpJw/copy"
+     }
+    ]
+   },
+   {
+    "name": "Slides",
+    "items": [
+     {
+      "title": "Day 1 Slides: Why Medical Language Matters",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1rNke-wgZOgb5VO_nz3KhrRIAF6FsAQUQpVIKP3SMNLo/copy"
+     },
+     {
+      "title": "Day 2 Slides: Word Roots and Combining Forms",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/15HEU63EUnVjwq9ukbDLDcP1q_5QZYp6WPOZl7ucRScs/copy"
+     },
+     {
+      "title": "Day 3 Slides: Prefixes",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1VlnZFb3oN2NV-jAKaQiEW_Wjl6svQX_4ULgG9epKgV8/copy"
+     },
+     {
+      "title": "Day 4 Slides: Diagnostic and Symptom Suffixes",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1vKD3qARZaDoxNohLF3H8udM28dAlQrWEL-ltduGimI0/copy"
+     },
+     {
+      "title": "Day 5 Slides: Surgical and Procedure Suffixes",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1W7leWEfD3wvo18n_SNwbAdUK1a9D0m5606JE6_B-9z0/copy"
+     },
+     {
+      "title": "Day 6 Slides: Pronunciation, Spelling and Plurals",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1h_dDrTsfNSXrOSL-txYtKiV8yXZnkAD2ByBPZmPaGDQ/copy"
+     },
+     {
+      "title": "Day 7 Slides: Abbreviations and the Do Not Use List",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/14H4fKBBnGZaSAG2KolhMdpr4hamR347aevd8O5tt-FY/copy"
+     },
+     {
+      "title": "Day 8 Slides: Directional Terms, Planes, Cavities and Quadrants",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/14ajY2yUiOlzOcmJtMEOgZaZS8k7cizr5FC5UtAkt3WQ/copy"
+     },
+     {
+      "title": "Day 9 Slides: Chart Lab: Build-a-Word Lab",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/115cK3dUQDkExJQtiq_wJaUZCz_4Co7uQ5LC9Zn9ImQs/copy"
+     },
+     {
+      "title": "Day 10 Slides: Chart Lab: Decode an Admission Note",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1xOYSWy-JXK7h1KEmiVj9rjqL-YJZP_CcO92u1A0hVtg/copy"
+     }
+    ]
+   },
+   {
+    "name": "Student handouts",
+    "items": [
+     {
+      "title": "Day 1 Guided Notes: Why Medical Language Matters",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1HK9y2miEYwlCjLi2DUI1T8gAOQLUGXTENUAxUaLwL8M/copy"
+     },
+     {
+      "title": "Day 1 Worksheet: Why Medical Language Matters",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1QRHif91i1PhBYMlYtW9xfsMHvyoL_c-ZUAx70NiHimw/copy"
+     },
+     {
+      "title": "Day 2 Student Packet: Word Roots and Combining Forms",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1Lt1WknyjdZSYjr9zEzhxG7YLr7P7SBVq4cHMcuKbJ-o/copy"
+     },
+     {
+      "title": "Day 3 Student Packet: Prefixes",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1xcZz34HWUMr8GpddhxUbcsceRNQzSBIxOakGlE2uAhA/copy"
+     },
+     {
+      "title": "Day 4 Student Packet: Diagnostic and Symptom Suffixes",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1Q9GnK4TIIZtNRD4rr1hRUeWG4T8GL-mtKgKiR_66DW4/copy"
+     },
+     {
+      "title": "Day 5 Student Packet: Surgical and Procedure Suffixes",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1X2mr9QhtzWkMMdc62b0mf2kdDD6vwsWWW7Mvs_SIqwY/copy"
+     },
+     {
+      "title": "Day 6 Student Packet: Pronunciation, Spelling and Plurals",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/171i6ElL_eJkScFf_5G6MQoyYfNesKwbfIEP4uhqiIwA/copy"
+     },
+     {
+      "title": "Day 7 Student Packet: Abbreviations and the Do Not Use List",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1cQ_kkYPtD26kqp-btpaGGoWXCEmku13UK2tkRr2TIkg/copy"
+     },
+     {
+      "title": "Day 8 Student Packet: Directional Terms, Planes, Cavities and Quadrants",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1pKgA3OaGzEzKtBnJ1EwpDi-BCAlkAq2FKI8ACMz-SPw/copy"
+     },
+     {
+      "title": "Day 9 Student Packet: Chart Lab: Build-a-Word Lab",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1CAyGXTb4hp4FMvToQoDRcCank4l6M9ohb3P-Kfup1ec/copy"
+     },
+     {
+      "title": "Day 10 Student Packet: Chart Lab: Decode an Admission Note",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/10IH8AHzrvUJiz2DLPWGF-uKn1WzFDUJOict7CKb4qLU/copy"
+     }
+    ]
+   }
+  ]
+ },
  "hm": {
   "course": "The Human Machine",
   "unit": "Unit 1: Foundations of the Body",
