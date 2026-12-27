@@ -119,6 +119,7 @@ p{margin:0}
   .mainnav>a,.mainnav .dd>button{width:100%;justify-content:flex-start}
   .site-header.open{max-height:100vh;max-height:100dvh;overflow-y:auto;overscroll-behavior:contain;-webkit-overflow-scrolling:touch}
   html.menu-open{overflow:hidden}
+  html.menu-open .site-header.open{position:fixed;left:0;right:0}
 }
 
 /* Sections */
