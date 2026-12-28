@@ -2055,5 +2055,256 @@ export const RESOURCES = {
     ]
    }
   ]
+ },
+ "ps": {
+  "course": "Inside the Mind: Psychology",
+  "unit": "Unit 1: Psychology as a Science",
+  "groups": [
+   {
+    "name": "Teacher resources",
+    "items": [
+     {
+      "title": "Syllabus",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1juiXPRlUxZx4i5_L6TWRKt2UglK8O6U2GizOa4B9o1Y/copy"
+     },
+     {
+      "title": "Course Teacher Guide",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1pz9GmJL9eZ1BBiZpjQQDPGSIOVjlZzvhgWK98PQKcNQ/copy"
+     },
+     {
+      "title": "Course Outline",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1To8qjJRd78BQ5auQOghEuUgAprxE0Wor2jx9j6fI1dU/copy"
+     },
+     {
+      "title": "Standards Map",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/10CooiWwIVI2H0Xz6-JyaJa92VIkBTHbkPV3xsUjMdHo/copy"
+     },
+     {
+      "title": "Family Letter",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1wMNlVkom9dEFl9AO9MDeg6RIuVB0PLmLR3oZh3gL-4o/copy"
+     },
+     {
+      "title": "Sensitive Topics Guide",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1RvhkZeEPDmFNJb_ew_Q_TqwdzQ0VNdLCN3XmdmGonZA/copy"
+     },
+     {
+      "title": "Unit 1 Overview",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/10G29bO1a-RfmeSSlsTFIO91rFw5Ndfpt1GkJMgvL9cg/copy"
+     },
+     {
+      "title": "Unit 1 Sub Plan",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/17qS5cTO4OAtgUgMZDVk5CVrfPVUYEP2WABlhCgPvaZA/copy"
+     },
+     {
+      "title": "Day 01 Teacher Guide: Welcome: What Psychology Studies",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1vMD3EFcWv9dzOh7wMfhIycNo6wuEafgUX8_qmlqm-Ys/copy"
+     },
+     {
+      "title": "Day 02 Teacher Guide: Perspectives: From Freud to Neuroscience",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1-0fZ5YScZs2BQqEXeby9WwynQ4A_6RZnjuo2r4T-aG4/copy"
+     },
+     {
+      "title": "Day 03 Teacher Guide: Myths, Pop Psychology and Thinking Like a Scientist",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1s5Idakktz3bsa6y5k9zMVW8yz-99uFuxVfoqTp4L56A/copy"
+     },
+     {
+      "title": "Day 04 Teacher Guide: The Scientific Method in Psychology",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1jke0KahkhmRtvkgFay8Z4GUWKAZqZ4BtU0B7V-CSWXM/copy"
+     },
+     {
+      "title": "Day 05 Teacher Guide: Experiments: Variables, Groups and Random Assignment",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1TgAAjCkyNaKAz9bj56MzFPTKDCDDaS-rAj6WLADw4DU/copy"
+     },
+     {
+      "title": "Day 06 Teacher Guide: Correlation, Surveys and Case Studies",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1IlrNalitnm2hFnWj4tfcXSUCuBkKAJ1NHwwwgw6LuPw/copy"
+     },
+     {
+      "title": "Day 07 Teacher Guide: Data Lab: Reading Graphs and Basic Statistics in Sheets",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1xYxXKqi_YTDHR5x0BY-_lUm7uxr5NjodFdeQUkv3KZQ/copy"
+     },
+     {
+      "title": "Day 08 Teacher Guide: Research Ethics: Consent, Harm and Debriefing",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1hRYlJzUEKbkVzymAGeMV1Rl_CZMzSbJzMU8eJujllsY/copy"
+     },
+     {
+      "title": "Day 09 Teacher Guide: Capstone Studio: Pick a Research Question (M1)",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1qim-rBq9fzbiuAMJGn8oIOi_ugBzgrOdur9mywaVSW8/copy"
+     }
+    ]
+   },
+   {
+    "name": "Slides",
+    "items": [
+     {
+      "title": "Day 01 Slides: Welcome: What Psychology Studies",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1xqgYVFBo4c_9h0iSppYhRhmj_xfKReovUysjghfGCuo/copy"
+     },
+     {
+      "title": "Day 02 Slides: Perspectives: From Freud to Neuroscience",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1r5yJ9qg35g3KuI-Zy6iaGObOJRuVJMXVA1KRDl69OZI/copy"
+     },
+     {
+      "title": "Day 03 Slides: Myths, Pop Psychology and Thinking Like a Scientist",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1c104j0_YG3a6MFhZK2_E-m9Xo5O4ZC22s7uqGSjOl4w/copy"
+     },
+     {
+      "title": "Day 04 Slides: The Scientific Method in Psychology",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1CprEO2OWa1QRV5bFTahquj2-LZBo42ruUf-FCOzvsQc/copy"
+     },
+     {
+      "title": "Day 05 Slides: Experiments: Variables, Groups and Random Assignment",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1RBrgNNQYB7v-92o_2wxpdp5GkQA2LnLlZCIRcQbAD6c/copy"
+     },
+     {
+      "title": "Day 06 Slides: Correlation, Surveys and Case Studies",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1GajDooXvC3tmjsXZQvb_Wpm7pvRdPAuZXgYalrZ3leY/copy"
+     },
+     {
+      "title": "Day 07 Slides: Data Lab: Reading Graphs and Basic Statistics in Sheets",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1vb86A7UYRgYftWO5Ud6OxYxlHLz5oJB2ZqEqE5dwlQ4/copy"
+     },
+     {
+      "title": "Day 08 Slides: Research Ethics: Consent, Harm and Debriefing",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1tzFzsd-HCYF5w4BkShsHXZTND4_AzOF2WDFBhzKZFWc/copy"
+     },
+     {
+      "title": "Day 09 Slides: Capstone Studio: Pick a Research Question (M1)",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1XMPWHGztyoFuX76miBldvcDWO5n6PI42DTVt8sMVGi4/copy"
+     }
+    ]
+   },
+   {
+    "name": "Student handouts",
+    "items": [
+     {
+      "title": "Day 01 Guided Notes: Welcome: What Psychology Studies",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1NR26f1CZvgwXxGnEYQZjf64hVFjQkTModlLKxHcGtOg/copy"
+     },
+     {
+      "title": "Day 01 Myth or Fact Check",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/18H-QVZfxjc-NdMtoTJHFL2MBpAH8p9HCHI2yIbjqWEU/copy"
+     },
+     {
+      "title": "Day 02 Guided Notes: Perspectives: From Freud to Neuroscience",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1Ca8011jh1nLV-t731d3wwjjWOfhBaQiENziAcjFkM_0/copy"
+     },
+     {
+      "title": "Day 02 Perspective Lens Cards",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1QFgVqMMX42tan8K1ErQF3O2BLt9JZI3fa4pSFaEpIDk/copy"
+     },
+     {
+      "title": "Day 03 Claim Check Cards",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1JiHzgGC18PKbwzvBNRHf-VaHo_VtpuDb0UsKlrTZODQ/copy"
+     },
+     {
+      "title": "Day 03 Guided Notes: Myths, Pop Psychology and Thinking Like a Scientist",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1ZpBUba809ArY3ptaRHV-3yoE6bnnkC28sfG8bfssJlk/copy"
+     },
+     {
+      "title": "Day 03 Hindsight Demo Cards",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1QfTN4cu3Cvn4_r2OyAtip7jYxbrQcmHtQ_H5i-9gABM/copy"
+     },
+     {
+      "title": "Day 04 Guided Notes: The Scientific Method in Psychology",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/15NlHuXwrYOSAj2jSYyYV8sSFWniEBTJyATMt53vKbcw/copy"
+     },
+     {
+      "title": "Day 04 Hypothesis Builder",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1nWUGTH9HwBT6Ec8ycDroc7xqJflqaOjajArUibrlFM8/copy"
+     },
+     {
+      "title": "Day 05 Experiment Detective Cases",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1oMpatwGQAmDazwTErf0Q0z9tXi-uArLlY55zNoTQoSE/copy"
+     },
+     {
+      "title": "Day 05 Guided Notes: Experiments: Variables, Groups and Random Assignment",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1xP8EAYW3JmSZtxWARfGnjpN_INnyLOF-_3WBv-bTaMo/copy"
+     },
+     {
+      "title": "Day 06 Guided Notes: Correlation, Surveys and Case Studies",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1G8f1VzNLahJmdcJ9Xw4PyVXqOXjsYJ7pfShHWXmm1KA/copy"
+     },
+     {
+      "title": "Day 06 Method Match and Headline Check",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1FlyEH2hoIvAi7HE_GIngULMNISi9A35I3f4d1RMjafo/copy"
+     },
+     {
+      "title": "Day 07 30-Second Guess Lab Sheet",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/13DrTdhCUzJUzp0AQRRlPp9btZ5Z8hRnf0nXSN6spu9E/copy"
+     },
+     {
+      "title": "Day 07 Guided Notes: Data Lab: Reading Graphs and Basic Statistics in Sheets",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1u6NVgRdPcISRlWwonA4plNvq_bT4xC8IT_WD7lGBz-M/copy"
+     },
+     {
+      "title": "Day 08 Ethics Board Case Files",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1w0__hmcfAofFBpNsI47tL3RspU0F55GDiyjXyoRNyNI/copy"
+     },
+     {
+      "title": "Day 08 Guided Notes: Research Ethics: Consent, Harm and Debriefing",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1AgBn2IqTIQbv4slNEBu1y5roZkRb0kMjC5ZV9JCHrvs/copy"
+     },
+     {
+      "title": "Day 09 Guided Notes: Capstone Studio: Pick a Research Question (M1)",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1ojmDQxG_bvKiOGUuyJd9YBGcd2CePzGmCuVWaF8d6rM/copy"
+     },
+     {
+      "title": "Day 09 M1 Milestone Packet",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1F89HlJ4YowBzCe64OnDa7RTOzQfsuakZA7LFgHa8N34/copy"
+     },
+     {
+      "title": "Day 09 M1 Rubric",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1kelrOEK6IX6cmn2IhOzUit999_67Fqht_ZhyjkvObLA/copy"
+     }
+    ]
+   }
+  ]
  }
 };
