@@ -1,5 +1,5 @@
 // Free materials box. Shows the Unit 1 files only to signed-in teachers with a finished profile.
-import { RESOURCES } from './resources.js?v=20261227f';
+import { RESOURCES } from './resources.js?v=20261228a';
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const LOCK = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
@@ -13,6 +13,7 @@ function lockedHTML(msg, primary, secondary) {
 
 function filesHTML(key) {
   const c = RESOURCES[key];
+  if (!c) return '<p class="muted">This Unit 1 sample is coming soon. Email <a href="mailto:info@edcomplish.com">info@edcomplish.com</a> and we will send it to you.</p>';
   const groups = c.groups.map((g) => `<div class="files"><h4>${esc(g.name)} (${g.items.length})</h4><ul class="flist">${
     g.items.map((f) => `<li><span>${esc(f.title)}<span class="k">${({ slides: 'Google Slides', sheet: 'Google Sheet' })[f.kind] || 'Google Doc'}</span></span>
       <a class="btn btn-outline btn-sm" data-dl="${key}" data-file="${esc(f.title)}" data-kind="${f.kind}" href="${f.url}" target="_blank" rel="noopener" aria-label="Make a copy of ${esc(f.title)}">Make a copy</a></li>`).join('')
