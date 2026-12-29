@@ -2306,5 +2306,231 @@ export const RESOURCES = {
     ]
    }
   ]
+ },
+ "fm": {
+  "course": "Financial Math",
+  "unit": "Unit 1: Percent Power and Spreadsheets",
+  "groups": [
+   {
+    "name": "Teacher resources",
+    "items": [
+     {
+      "title": "Financial Math Syllabus",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1S2b1SIq6xBbFeJP2n7iNLQ8MSElYS8Hr2BTeA9szK8A/copy"
+     },
+     {
+      "title": "Financial Math Course Teacher Guide",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1sk_WCmK11b0ewzfSpysETYmtz_9PDn8nlMa7ESBW8BQ/copy"
+     },
+     {
+      "title": "Financial Math Course Outline",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1sXrbdK43Pbs-i7nm9TNsniYAzh2yW3mgniGZP7h9mh4/copy"
+     },
+     {
+      "title": "Financial Math Standards Map",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1VdJsMLrfll93mvWwjQy8yzNFtbKlGiiiqEZdHpse_Z0/copy"
+     },
+     {
+      "title": "Financial Math Family Letter",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1rTYwQCvjJc8Axb6PjJX2Sf3IXnU4MZRutkCfgrTP2M4/copy"
+     },
+     {
+      "title": "Financial Math Vocabulary List",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1PyeY9iIuBu6lQayo_WDa8CLH97N-1PuY964Xxy1tuCI/copy"
+     },
+     {
+      "title": "Unit 1 - Percent Power and Spreadsheets Overview",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/16dHQlHFgchm_6zgcWMcGQ9nxONQx8JfvdrXdXgrqJPo/copy"
+     },
+     {
+      "title": "Day 01 Teacher Guide: Course Launch: Money Is Math",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1zaFYS7COUuzC0z8FJOPzDgX-AjTD0uPsy9yEWd2483w/copy"
+     },
+     {
+      "title": "Day 02 Teacher Guide: Percents, Decimals and Fractions in Money",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/181DMC5GmlRG0zIkND6FWBlUw7lI3aJur_eIWG7gBAvI/copy"
+     },
+     {
+      "title": "Day 03 Teacher Guide: Percent Change: Up, Down and Back Again",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1Vjd3A8OsjQp16VCrM-67gtGKy6sQDrnGbS404TgMCdY/copy"
+     },
+     {
+      "title": "Day 04 Teacher Guide: Discounts, Markups and Stacked Percents",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1FTVHaR60-RMXc3NuH75IuKKqvqlrCo-t3LWYxYQWl0c/copy"
+     },
+     {
+      "title": "Day 05 Teacher Guide: Sales Tax, Tips and Working Backward",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1J5F08CKvDcAuPtJ7CvZMxaJsDjtxRvO-smRe-Ggl5LQ/copy"
+     },
+     {
+      "title": "Day 06 Teacher Guide: Rates, Ratios and Unit Price",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1Zi97lWZz6CdcLxJYvM55tgND_4MykD1sPq9qTf7V_Gg/copy"
+     },
+     {
+      "title": "Day 07 Teacher Guide: Spreadsheet Lab: Formulas, Cell References and Fill",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1zPqBX9KgcDIiqKrnGVwPAXBLZQesHod7Jf6kTi5q8Jc/copy"
+     },
+     {
+      "title": "Day 08 Teacher Guide: Model Studio: Meet Your Client (M1 Due)",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1EgQiROm8JREx4L02jJSHaZDz33i-hShe1ZGbfJZ6Rgw/copy"
+     }
+    ]
+   },
+   {
+    "name": "Slides",
+    "items": [
+     {
+      "title": "Day 01 Slides: Course Launch: Money Is Math",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1VpsoHcxWR8b9n9eID8V6aVGpdV3fKWTRAcWOm6m8QDI/copy"
+     },
+     {
+      "title": "Day 02 Slides: Percents, Decimals and Fractions in Money",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1VZ2wFNzYXk2mEi7QPLF7UtWsd_OEsuhz3lf70PbAtgQ/copy"
+     },
+     {
+      "title": "Day 03 Slides: Percent Change: Up, Down and Back Again",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1ibjFQYXriy9r4XbBY8emob4dbFVd2l2ggAE6qqBgy5w/copy"
+     },
+     {
+      "title": "Day 04 Slides: Discounts, Markups and Stacked Percents",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1E8_B38mHdatO_lkd_uuAvByooCKpRwIdAsm3DM8G4Xg/copy"
+     },
+     {
+      "title": "Day 05 Slides: Sales Tax, Tips and Working Backward",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1kH0SPKXJaBID2IAJ0SZvapEBSq1sfjyAhvO_1MbOupE/copy"
+     },
+     {
+      "title": "Day 06 Slides: Rates, Ratios and Unit Price",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1Z3yuA-ZD9EgQ0ygSA6BhE-EwxOLdURajFn9I67FDSyo/copy"
+     },
+     {
+      "title": "Day 07 Slides: Spreadsheet Lab: Formulas, Cell References and Fill",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1fWfdZ8gpjIOuwSeL9j8LW_zBZWN3UWbxB049wXK1TWE/copy"
+     },
+     {
+      "title": "Day 08 Slides: Model Studio: Meet Your Client (M1 Due)",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1IvTYfGQX5db5VBG0KRsxX5-Ru84qJW5dTnxyab9-GgM/copy"
+     }
+    ]
+   },
+   {
+    "name": "Student handouts",
+    "items": [
+     {
+      "title": "Day 01 Client Cards: Meet Your Client",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1huGvkpNSWtdhOjW7rHrzd6vnRcqyFlKNywznrhd9L-I/copy"
+     },
+     {
+      "title": "Day 01 Guided Notes: Course Launch: Money Is Math",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1rc332wn-pcWo-gR0NOGj2AC7tDBS_WJF6R2miFAs0pg/copy"
+     },
+     {
+      "title": "Day 01 Practice: Money Is Math Warm-Up",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1qf5W8Gf_Et13mEBvVTAcBgIfBAlsbicXKOQOfiskuX8/copy"
+     },
+     {
+      "title": "Day 02 Guided Notes: Percents, Decimals and Fractions in Money",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1ljdHO5uobkQ-G1Gy7ZYZRXhgqYlYpq1AbV3_BQDvznw/copy"
+     },
+     {
+      "title": "Day 02 Practice: Percent Toolkit",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1QlGgubqMJLDWvN5vwdaP6EIePwRkz2KmyQi8KITGBzM/copy"
+     },
+     {
+      "title": "Day 03 Guided Notes: Percent Change: Up, Down and Back Again",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1Q2_l9A7Za1TGod7WBcUKVROWIvW8aEunH_BX8JnpviQ/copy"
+     },
+     {
+      "title": "Day 03 Practice: Change Detectives",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1aXrjvB-h2VXGD7Sig9ppLDtZZPGigyRteNZdjSpc26s/copy"
+     },
+     {
+      "title": "Day 04 Guided Notes: Discounts, Markups and Stacked Percents",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/101_ai1_KXAJmqajTRosnHqj9lCIWh-VRtnVbz3hKL2Q/copy"
+     },
+     {
+      "title": "Day 04 Practice: Deal or No Deal",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1i9yyA4iQTerS07rxXEiKoqlhY4V7Sig0G3CPVvcBuos/copy"
+     },
+     {
+      "title": "Day 05 Guided Notes: Sales Tax, Tips and Working Backward",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1unIjkqyxj_Njnm5IblWydN2n-xFeEOSd4GQrEvM9Xq4/copy"
+     },
+     {
+      "title": "Day 05 Practice: Receipt Math",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1QOtI40eSJe8VVofXLYRj3xgmFIn_ryrIIMI1FU0od6o/copy"
+     },
+     {
+      "title": "Day 06 Guided Notes: Rates, Ratios and Unit Price",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1Vx9s7JfSiQCp_ja5ETBnWYeWNLpXmYW8ORs1psMl4wk/copy"
+     },
+     {
+      "title": "Day 06 Practice: Better Buy Challenge",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1r-g3qp6wH2960t9h1u51gOIpFpI0nJkycRb3URIvNi0/copy"
+     },
+     {
+      "title": "Day 07 Guided Notes: Spreadsheet Lab: Formulas, Cell References and Fill",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1k8hoKE1vq3sKFZD5OmzKoC8Y4NfwpDDcgaYRjZ1MKh4/copy"
+     },
+     {
+      "title": "Day 07 Lab Sheet: The Price Tracker",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1sNRkmnTP72NjBNzNMt4Hy6ublWOw6yDLJzFFof2Meuw/copy"
+     },
+     {
+      "title": "Day 07 Spreadsheet: Price Tracker Lab",
+      "kind": "sheet",
+      "url": "https://docs.google.com/spreadsheets/d/1MsFShx2WcRVCQaZ_F-AZFJdhiTLqSFCLz2_GaYGU18o/copy"
+     },
+     {
+      "title": "Day 08 Milestone Packet: M1: Client Profile and Model Setup",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1DvH7kZ4g6L6sGlMoja_JUudcIhK1c3s19MWlB0vu_sI/copy"
+     },
+     {
+      "title": "Day 08 Spreadsheet: 10-Year Money Model Starter",
+      "kind": "sheet",
+      "url": "https://docs.google.com/spreadsheets/d/1hKmeOur2dB4RHpfJPqi8fDoG23OofN52ytu7SAyJZC8/copy"
+     }
+    ]
+   }
+  ]
  }
 };
