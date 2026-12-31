@@ -290,7 +290,7 @@ export const RESOURCES = {
   "course": "Money Moves",
   "unit": "Unit 1: Money Moves Starts Here",
   "zip": "/downloads/money-moves-unit-1-sample.zip",
-  "zipSize": "5.0 MB",
+  "zipSize": "5.1 MB",
   "groups": [
    {
     "name": "Teacher resources",
@@ -419,6 +419,11 @@ export const RESOURCES = {
       "title": "Day 07 Life Card Profile",
       "kind": "doc",
       "url": "https://docs.google.com/document/d/1IYvH3uo4UWI7q3JS1F8TQCUZquR-gl7yvU8jf8RkneM/copy"
+     },
+     {
+      "title": "Day 08 Money Map: Milestone 1 Workbook",
+      "kind": "sheet",
+      "url": "https://docs.google.com/spreadsheets/d/1BoIiTVa-y_vkGsVhLc1cwfTnmS8gnSgj5vyvpdlBGOE/copy"
      },
      {
       "title": "Life Card Set",
@@ -1454,6 +1459,11 @@ export const RESOURCES = {
       "url": "https://docs.google.com/document/d/1AOh4C1Ktls8rLS6lk5quqLQpeFX0ps5dt9BckrQc8Yo/copy"
      },
      {
+      "title": "Unit 1 Sub Plan",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/10SLJdOg2AOJKI9WWiMWdA1dulSr0WFNadwSHFiPR5as/copy"
+     },
+     {
       "title": "Day 1 Teacher Guide: Why Medical Language Matters",
       "kind": "doc",
       "url": "https://docs.google.com/document/d/1ZrIfYokOh44GDkHAOkYTVaqtvPONRFV0qOAKy9Et8xQ/copy"
@@ -2393,7 +2403,7 @@ export const RESOURCES = {
   "course": "Financial Math",
   "unit": "Unit 1: Percent Power and Spreadsheets",
   "zip": "/downloads/financial-math-unit-1-sample.zip",
-  "zipSize": "3.2 MB",
+  "zipSize": "3.3 MB",
   "groups": [
    {
     "name": "Teacher resources",
@@ -2432,6 +2442,11 @@ export const RESOURCES = {
       "title": "Unit 1 - Percent Power and Spreadsheets Overview",
       "kind": "doc",
       "url": "https://docs.google.com/document/d/16dHQlHFgchm_6zgcWMcGQ9nxONQx8JfvdrXdXgrqJPo/copy"
+     },
+     {
+      "title": "Unit 1 Sub Plan",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/10knlDr9bz2eDNKkr8RjHxEaXDmMEkF2F0_ozGQxDqF0/copy"
      },
      {
       "title": "Day 01 Teacher Guide: Course Launch: Money Is Math",

@@ -1,5 +1,5 @@
 // Free materials box. Shows the Unit 1 files only to signed-in teachers with a finished profile.
-import { RESOURCES } from './resources.js?v=20261231a';
+import { RESOURCES } from './resources.js?v=20261231b';
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const LOCK = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
