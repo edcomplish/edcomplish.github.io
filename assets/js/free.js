@@ -1,5 +1,5 @@
 // Free materials box. Shows the Unit 1 files only to signed-in teachers with a finished profile.
-import { RESOURCES } from './resources.js?v=20261228a';
+import { RESOURCES } from './resources.js?v=20261231a';
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const LOCK = '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
@@ -20,11 +20,11 @@ function filesHTML(key) {
   }</ul></div>`).join('');
   return `<div style="display:grid;gap:22px">
     <div class="actions" style="align-items:center;justify-content:space-between">
-      <div><h3>${esc(c.course)}: ${esc(c.unit)}</h3><p class="muted" style="font-size:15px">${c.zip ? 'Every file as a PDF in one ZIP, or a Google copy of each file below.' : 'A Google copy of each file below.'}</p></div>
+      <div><h3>${esc(c.course)}: ${esc(c.unit)}</h3><p class="muted" style="font-size:15px">${c.zip ? 'Download every file as a PDF in one ZIP, no Google account needed. Or make an editable Google copy of any file below. Sign in to Google first, and each copy lands in your own Drive.' : 'Make an editable Google copy of each file below. Sign in to Google first, and each copy lands in your own Drive.'}</p></div>
       ${c.zip ? `<a class="btn btn-primary" data-dl="${key}" data-zip data-file="${esc(c.course + ' Unit 1 ZIP')}" data-kind="zip" href="${c.zip}" download>Download all as PDF (${c.zipSize})</a>` : ''}
     </div>
     ${groups}
-    <p class="note">Sign in to your school Google account before you click Make a copy; each copy lands in your own Drive. Slide copies include the speaker notes${c.zip ? '; the PDFs do not' : ''}. Want the Unit 1 test and answer keys? Email <a href="mailto:info@edcomplish.com?subject=${encodeURIComponent(c.course + ' Unit 1 keys')}">info@edcomplish.com</a> from your school address.</p>
+    <p class="note">If Google says you need access, switch to the account you normally use for Drive and try again. Slide copies include the speaker notes${c.zip ? '; the PDFs do not' : ''}. Want the Unit 1 test and answer keys? Email <a href="mailto:info@edcomplish.com?subject=${encodeURIComponent(c.course + ' Unit 1 keys')}">info@edcomplish.com</a> from your school address.</p>
   </div>`;
 }
 

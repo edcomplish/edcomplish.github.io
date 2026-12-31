@@ -289,6 +289,8 @@ export const RESOURCES = {
  "mm": {
   "course": "Money Moves",
   "unit": "Unit 1: Money Moves Starts Here",
+  "zip": "/downloads/money-moves-unit-1-sample.zip",
+  "zipSize": "5.0 MB",
   "groups": [
    {
     "name": "Teacher resources",
@@ -297,6 +299,11 @@ export const RESOURCES = {
       "title": "Unit 1 Teacher Guide",
       "kind": "doc",
       "url": "https://docs.google.com/document/d/1DHAEtLwBI4xaAGVkh9JWwtr8JZe-NBfK-Kwon5NxuqM/copy"
+     },
+     {
+      "title": "Unit 1 Sub Plan",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1uFjnrnCgKcg6nEQPt9vYGdzJCftBkD9Amm2jQAtI4f0/copy"
      },
      {
       "title": "Course Overview for Schools",
@@ -319,9 +326,24 @@ export const RESOURCES = {
     "name": "Slides",
     "items": [
      {
+      "title": "Unit 1 Bell Ringers and Exit Tickets",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1_E2ofqdGr5vC0obeVJw7CG2taFQYKb-jFndhWKoek9U/copy"
+     },
+     {
       "title": "Day 01 Slides: What Money Means to You",
       "kind": "slides",
       "url": "https://docs.google.com/presentation/d/1C8Y85JDMPK6fgQNr0vSOLA-JpUjT19uy_D-u_6HxGcM/copy"
+     },
+     {
+      "title": "Day 02 Slides: Needs, Wants and Opportunity Cost",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1VV0MIoHABqUvuxq0rAreBKFwRvEbsaPAnIyWyBXKSFs/copy"
+     },
+     {
+      "title": "Day 03 Slides: A Five-Step Decision Model",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/11Iw1TXck5CGNwSfC3IrosQOPxWpL3RnSft9yVztJHvs/copy"
      },
      {
       "title": "Day 04 Slides: SMART Money Goals",
@@ -329,9 +351,29 @@ export const RESOURCES = {
       "url": "https://docs.google.com/presentation/d/15Qinue0Ufim96oEzzlHG66HkDct0BawxdhJFVU5y9rY/copy"
      },
      {
+      "title": "Day 05 Slides: Habits, Emotions and Marketing",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/15-cTyxZVNkyfLX93oLB3vWWb6AGieklbJ5eOr3bmpHM/copy"
+     },
+     {
+      "title": "Day 06 Slides: Who to Trust for Money Advice",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/19Q6gyTpZVlbPuGsLP5wgFdZ_vD2jqy_RBFxUHQ-SN5g/copy"
+     },
+     {
       "title": "Day 07 Slides: Draw Your Life Card",
       "kind": "slides",
       "url": "https://docs.google.com/presentation/d/1CWNpwylw51TqiU_axn8ZvIJ6_2EYodZCenLAMdh-pcI/copy"
+     },
+     {
+      "title": "Day 08 Slides: Values and Goals (M1 Due)",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1qtXgvlV8BtIYYouZcb5vzKOlyHU5OBysA-nBwLDyIhU/copy"
+     },
+     {
+      "title": "Day 09 Slides: Unit 1 Test",
+      "kind": "slides",
+      "url": "https://docs.google.com/presentation/d/1rzFtdcT514Y-ngmKqaBviAKbSlOgclkeGbg2sIF2XOM/copy"
      }
     ]
    },
@@ -349,9 +391,29 @@ export const RESOURCES = {
       "url": "https://docs.google.com/document/d/1ZnO12EO1EBNRUGk4xoLXFvZD_QoaPdhaM1vRs-aOXhY/copy"
      },
      {
+      "title": "Day 02 Trade-Off Cards",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1MoVLr-rKU8QbIVsDopiW7A_8LChY-KZ3jBOkBKmvXjg/copy"
+     },
+     {
+      "title": "Day 03 Decision Scenarios",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1RXGsuh4wMUBossLaSzfbFdL0c7VhpUMsYVlQoRCoCrA/copy"
+     },
+     {
       "title": "Day 04 Goal Builder",
       "kind": "doc",
       "url": "https://docs.google.com/document/d/1HXPlW3j4vavV3sMtn_1euBh0dh4GIaZKf-69OeutJaA/copy"
+     },
+     {
+      "title": "Day 05 Spending Trigger Log",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1guvGyRhZXfafe7JsMFn6gtAOA9VucuXbAzj7EX3WNOM/copy"
+     },
+     {
+      "title": "Day 06 Advice Fact-Check",
+      "kind": "doc",
+      "url": "https://docs.google.com/document/d/1cKPJdg5XKRzK4fUf_rkmkvGlFEeUlrWCoTevHoOENXs/copy"
      },
      {
       "title": "Day 07 Life Card Profile",
@@ -370,6 +432,8 @@ export const RESOURCES = {
  "hb": {
   "course": "Home Base",
   "unit": "Unit 1: Know Yourself",
+  "zip": "/downloads/home-base-unit-1-sample.zip",
+  "zipSize": "4.1 MB",
   "groups": [
    {
     "name": "Teacher resources",
@@ -601,6 +665,8 @@ export const RESOURCES = {
  "oo": {
   "course": "Out on Your Own",
   "unit": "Unit 1: Launching Adulthood",
+  "zip": "/downloads/out-on-your-own-unit-1-sample.zip",
+  "zipSize": "4.3 MB",
   "groups": [
    {
     "name": "Teacher resources",
@@ -832,6 +898,8 @@ export const RESOURCES = {
  "ml": {
   "course": "Market Lab",
   "unit": "Unit 1: Why Invest",
+  "zip": "/downloads/market-lab-unit-1-sample.zip",
+  "zipSize": "3.7 MB",
   "groups": [
    {
     "name": "Teacher resources",
@@ -1008,6 +1076,8 @@ export const RESOURCES = {
  "se": {
   "course": "Sports & Entertainment Marketing",
   "unit": "Unit 1: Welcome to the Front Office",
+  "zip": "/downloads/sports-entertainment-marketing-unit-1-sample.zip",
+  "zipSize": "8.4 MB",
   "groups": [
    {
     "name": "Teacher resources",
@@ -1199,6 +1269,8 @@ export const RESOURCES = {
  "ac": {
   "course": "Accounting I",
   "unit": "Unit 1: Why Accounting",
+  "zip": "/downloads/accounting-i-unit-1-sample.zip",
+  "zipSize": "2.4 MB",
   "groups": [
    {
     "name": "Teacher resources",
@@ -1360,6 +1432,8 @@ export const RESOURCES = {
  "mt": {
   "course": "Medical Terminology",
   "unit": "Unit 1: Foundations of Medical Language",
+  "zip": "/downloads/medical-terminology-unit-1-sample.zip",
+  "zipSize": "2.5 MB",
   "groups": [
    {
     "name": "Teacher resources",
@@ -1551,6 +1625,8 @@ export const RESOURCES = {
  "hm": {
   "course": "The Human Machine",
   "unit": "Unit 1: Foundations of the Body",
+  "zip": "/downloads/the-human-machine-unit-1-sample.zip",
+  "zipSize": "2.9 MB",
   "groups": [
    {
     "name": "Teacher resources",
@@ -1737,6 +1813,8 @@ export const RESOURCES = {
  "c1": {
   "course": "Child Development I",
   "unit": "Unit 1: Foundations of Child Development",
+  "zip": "/downloads/child-development-i-unit-1-sample.zip",
+  "zipSize": "7.3 MB",
   "groups": [
    {
     "name": "Teacher resources",
@@ -1908,6 +1986,8 @@ export const RESOURCES = {
  "c2": {
   "course": "Child Development II",
   "unit": "Unit 1: Foundations for the Growing Years",
+  "zip": "/downloads/child-development-ii-unit-1-sample.zip",
+  "zipSize": "6.3 MB",
   "groups": [
    {
     "name": "Teacher resources",
@@ -2059,6 +2139,8 @@ export const RESOURCES = {
  "ps": {
   "course": "Inside the Mind: Psychology",
   "unit": "Unit 1: Psychology as a Science",
+  "zip": "/downloads/inside-the-mind-unit-1-sample.zip",
+  "zipSize": "4.4 MB",
   "groups": [
    {
     "name": "Teacher resources",
@@ -2310,6 +2392,8 @@ export const RESOURCES = {
  "fm": {
   "course": "Financial Math",
   "unit": "Unit 1: Percent Power and Spreadsheets",
+  "zip": "/downloads/financial-math-unit-1-sample.zip",
+  "zipSize": "3.2 MB",
   "groups": [
    {
     "name": "Teacher resources",
