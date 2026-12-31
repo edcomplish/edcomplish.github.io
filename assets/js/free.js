@@ -13,7 +13,7 @@ function lockedHTML(msg, primary, secondary) {
 
 function filesHTML(key) {
   const c = RESOURCES[key];
-  if (!c) return '<p class="muted">This Unit 1 sample is coming soon. Email <a href="mailto:info@edcomplish.com">info@edcomplish.com</a> and we will send it to you.</p>';
+  if (!c) return '<p class="muted">For this Unit 1 sample, email <a href="mailto:info@edcomplish.com">info@edcomplish.com</a> and we will send it to you.</p>';
   const groups = c.groups.map((g) => `<div class="files"><h4>${esc(g.name)} (${g.items.length})</h4><ul class="flist">${
     g.items.map((f) => `<li><span>${esc(f.title)}<span class="k">${({ slides: 'Google Slides', sheet: 'Google Sheet' })[f.kind] || 'Google Doc'}</span></span>
       <a class="btn btn-outline btn-sm" data-dl="${key}" data-file="${esc(f.title)}" data-kind="${f.kind}" href="${f.url}" target="_blank" rel="noopener" aria-label="Make a copy of ${esc(f.title)}">Make a copy</a></li>`).join('')
